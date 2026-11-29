@@ -1855,9 +1855,18 @@ def note_text(lang: str, snap: dict, job: str) -> str:
 
 
 def patch_note(html: str, lang: str, snap: dict, job: str) -> str:
-    paragraph = f'<p class="note" id="auto-snapshot-note">{note_text(lang, snap, job)}</p>'
-    if 'id="auto-snapshot-note"' in html:
-        return re.sub(r'<p class="note" id="auto-snapshot-note">.*?</p>', paragraph, html, count=1, flags=re.S)
+    text = note_text(lang, snap, job)
+    pattern = r'(<p\b[^>]*\bid="auto-snapshot-note"[^>]*>)(.*?)(</p>)'
+    updated, count = re.subn(
+        pattern,
+        lambda m: m.group(1) + text + m.group(3),
+        html,
+        count=1,
+        flags=re.S,
+    )
+    if count == 1:
+        return updated
+    paragraph = f'<p class="note" id="auto-snapshot-note">{text}</p>'
     return html.replace("<main>", "<main>\n" + paragraph + "\n", 1)
 
 

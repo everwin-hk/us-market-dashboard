@@ -330,6 +330,30 @@ class StatusTests(unittest.TestCase):
         self.assertIn('data-status="overview-spx"', patched["en"])
         self.assertIn('id="sec-rank"', patched["zh"])
         self.assertIn('id="sec-rank"', patched["en"])
+        self.assertIn('id="auto-snapshot-note"', patched["zh"])
+        self.assertIn('id="auto-snapshot-note"', patched["en"])
+        self.assertIn('id="ath-chart-title"', patched["zh"])
+        self.assertIn('id="ath-chart-title"', patched["en"])
+
+    def test_snapshot_note_keeps_popup_markup(self):
+        sample = (
+            '<main>\n'
+            '<p class="note i-pop" id="auto-snapshot-note" role="note" hidden>OLD</p>\n'
+            "</main>"
+        )
+        out = mu.patch_note(sample, "en", self.snap, "post-close")
+        self.assertIn('class="note i-pop"', out)
+        self.assertIn('role="note"', out)
+        self.assertIn(" hidden>", out)
+        self.assertIn('id="auto-snapshot-note"', out)
+        self.assertIn("official closes for equities", out)
+        self.assertNotIn(">OLD<", out)
+        self.assertEqual(mu.patch_note(out, "en", self.snap, "post-close"), out)
+        morning = deepcopy(self.snap)
+        morning["crossAsset"]["dxy"]["displayKind"] = "intraday"
+        morning_out = mu.patch_note(out, "en", morning, "morning")
+        self.assertIn("not an official settlement", morning_out)
+        self.assertIn('class="note i-pop"', morning_out)
 
     def test_morning_does_not_rewrite_equity_status(self):
         base = mu.patch_html(self.pages["en"], "en", self.snap, "post-close")

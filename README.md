@@ -8,6 +8,10 @@ The site is public. GitHub Pages deploys the `main` branch from `/`. There is no
 
 This is not investment advice.
 
+## Reading the page
+
+Analysis is chart-first. Each analysis block keeps its title on the page and puts the longer write-up behind a parenthetical **（i）** in Chinese and **(i)** in English, set in plain text next to that title. Hover the (i) to open the detail. On a phone, tap the (i) to open it, then tap it again or tap outside to close. The control is a keyboard button named 詳情 / Details. A printed page still includes the full text: print expands every detail instead of leaving it hidden. Numeric tiles, tables, figure captions, date chips, the holdings selector, and the disclaimer 「非投資建議」 / “Not investment advice” stay on the page.
+
 ## Automatic updates
 
 `.github/workflows/update-market-snapshot.yml` runs `scripts/market_update.py` on the free GitHub-hosted Ubuntu runner. It does not use a paid Actions plan, a paid market-data vendor, or a repository secret. Quotes come from the public CNBC quote service already used by the pages (`https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol`), with Yahoo Finance daily bars as a free check. If those two disagree by more than 0.5% on a cash close, that close is left unchanged and the run fails instead of picking one silently. Smaller differences are kept, with CNBC as the cash-close source, and written into the run log.
