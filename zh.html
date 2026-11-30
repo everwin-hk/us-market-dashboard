@@ -1541,10 +1541,10 @@ p.i-label {
         <button type="button" class="btn-refresh" id="quote-refresh-btn">更新報價</button>
       </div>
     </div>
-    <div class="quote-status-row"><span id="quote-status" class="quote-status" data-snapshot-date="2026-11-27" data-snapshot-close="13:00" data-snapshot-job="post-close">數據：周五 11 月 27 日官方提早收市（開啟時可更新）</span></div>
+    <div class="quote-status-row"><span id="quote-status" class="quote-status" data-snapshot-date="2026-11-27" data-snapshot-close="13:00" data-snapshot-job="morning">數據：周五 11 月 27 日官方提早收市（開啟時可更新）</span></div>
       <div class="asof-row" aria-label="資料時點">
       <span class="asof"><b>股指／VIX／廣度</b>　2026-11-27 周五提早收市（13:00 ET／02:00 HKT 周六）</span>
-      <span class="asof"><b>跨資產</b>　原油／金銀：周五官方結算（WTI 對周三，感恩節無周四結算；Brent 對周四 ICE 官方）。DXY／日圓／離岸人民幣：周五外匯時段收市</span>
+      <span class="asof"><b>跨資產</b>　08:00 ET 盤中／即時，非股指官方收市，亦非把未結算報價寫成官方結算</span>
       <span class="asof"><b>HY OAS</b>　2026-11-26（最新官方 377 bps，與 25 日相同；27 日官方尚未公布）</span>
       <span class="asof"><b>10 年期</b>　2026-11-27 財政部官方（4.94%，較 25 日高 9 個基點）</span>
       <span class="asof"><b>CPI／PPI／NFP</b>　2026 年 10 月 BLS 官方（截至 11-28 香港，無新印值；10 月 CPI 同比仍未公布）</span>
@@ -1566,7 +1566,7 @@ p.i-label {
 
 <main>
 <p class="i-label">自動更新快照<button type="button" class="i-btn" aria-expanded="false" aria-controls="auto-snapshot-note" aria-label="詳情"><span class="i-mark" aria-hidden="true">（i）</span></button></p>
-<p class="note i-pop" id="auto-snapshot-note" role="note" hidden>自動更新快照：股指、VIX、11 隻產業 SPDR 與 SPY／QQQ／RSP／QQEW／SPYM 的官方收市為周五 11 月 27 日官方提早收市（13:00 ET）。狀態短句（調整區間、VIX 區間、已儲存的 11 月 5 日收市對照、已儲存連升連跌、產業領漲／落後）依同一收市規則更新。早晨 08:00 ET 只更新跨資產，不覆蓋股指收市與那些狀態短句。見底判斷、概率、評論、GDP、PCE、CPI、PPI、NFP、官方 HY OAS、ChartRow 廣度、SSGA 持股權重與財政部現金收益率維持人工版本。</p>
+<p class="note i-pop" id="auto-snapshot-note" role="note" hidden>自動更新快照：股指、VIX、11 隻產業 SPDR 與 SPY／QQQ／RSP／QQEW／SPYM 的官方收市為周五 11 月 27 日官方提早收市（13:00 ET）。狀態短句（調整區間、VIX 區間、已儲存的 11 月 5 日收市對照、已儲存連升連跌、產業領漲／落後）依同一收市規則更新。早晨 08:00 ET 只更新跨資產，不覆蓋股指收市與那些狀態短句。見底判斷、概率、評論、GDP、PCE、CPI、PPI、NFP、官方 HY OAS、ChartRow 廣度、SSGA 持股權重與財政部現金收益率維持人工版本。跨資產磚上若標明盤中，該數字不是官方結算。</p>
 
 <!-- ===================== 總覽 ===================== -->
 <section class="block" id="overview">
@@ -1605,9 +1605,9 @@ p.i-label {
       <div class="tile-top"><span class="ico cyan" aria-hidden="true"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v14M8.5 7.2c1.2-1 3.8-1 5 0s1.2 2.6 0 3.6c-1.2 1-3.8 1-5 0M8.5 10.8c1.2-1 3.8-1 5 0s1.2 2.6 0 3.6c-1.2 1-3.8 1-5 0"/></svg></span>
         <div class="k">DXY</div>
       </div>
-      <div class="v">104.04</div>
-      <span class="chg up">▲ ＋0.36%</span>
-      <div class="s">周五官方收市（CNBC 104.035）　｜　Yahoo 104.01</div>
+      <div class="v">104.33</div>
+      <span class="chg up">▲ ＋0.64%</span>
+      <div class="s">盤中 104.33；CNBC 104.327；Yahoo 104.30。上一官方數字仍為 104.04</div>
     </div>
     <div class="tile hero warn-card">
       <div class="tile-top"><span class="ico amber" aria-hidden="true"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="13" width="3.2" height="5" rx=".6" fill="currentColor" stroke="none"/><rect x="8.4" y="9" width="3.2" height="9" rx=".6" fill="currentColor" stroke="none"/><rect x="13.8" y="5" width="3.2" height="13" rx=".6" fill="currentColor" stroke="none"/></svg></span>
@@ -2119,7 +2119,7 @@ p.i-label {
       <div class="v">4.94%</div>
       <div class="d">11 月 27 日官方</div>
       <div class="s">財政部現金收益率｜較 25 日 4.85% 高 9 個基點<br/>2 年期 4.69%（較 25 日 4.61% 高 8 個基點）</div>
-    <div class="quote-official">市場收益率 US10Y 4.936%（14:30 ET，非財政部官方現金收益率）</div></div>
+    <div class="quote-official">市場收益率 US10Y 4.924%（07:59 ET，非財政部官方現金收益率）</div></div>
     <div class="tile">
       <div class="k">失業率 U-3</div>
       <div class="v">4.1%</div>
@@ -2240,9 +2240,9 @@ p.i-label {
 <div class="grid g4">
     <div class="tile" data-live="brent">
       <div class="k">布倫特 1 月</div>
-      <div class="v">95.44</div>
-      <div class="d">周五官方 −1.2%（對周四）</div>
-      <div class="s">ICE Jan’27 周五官方結算 95.44（周四官方 96.57；ICE 歐洲感恩節仍有結算）<br/>對周三官方 94.61 則升 0.83／0.88%<br/>2026 高 126.10（4/30）約 −24%</div>
+      <div class="v">95.94</div>
+      <div class="d">08:00 ET 盤中 −0.65%，非官方結算</div>
+      <div class="s">盤中 95.94；CNBC 95.94。上一官方數字仍為 95.44</div>
       <div class="range-wrap">
         <div class="range-bar"><div class="range-dot" style="left:76%;" title="95.44 對 2026 高 126.10"></div></div>
         <div class="range-labels"><span>周四 96.57</span><span>2026 高 126.10</span></div>
@@ -2250,9 +2250,9 @@ p.i-label {
     </div>
     <div class="tile" data-live="wti">
       <div class="k">WTI 1 月</div>
-      <div class="v">83.08</div>
-      <div class="d">周五官方 −0.7%（對周三）</div>
-      <div class="s">NYMEX Jan’27 周五官方結算 83.08（周三官方 83.68；感恩節無周四結算）<br/>2026 高 119.48（3/9）約 −30%</div>
+      <div class="v">83.77</div>
+      <div class="d">08:00 ET 盤中 ＋0.11%，非官方結算</div>
+      <div class="s">盤中 83.77；CNBC 83.77；Yahoo 83.08。上一官方數字仍為 83.08</div>
       <div class="range-wrap">
         <div class="range-bar"><div class="range-dot" style="left:70%;" title="83.08 對 2026 高 119.48"></div></div>
         <div class="range-labels"><span>周三 83.68</span><span>2026 高 119.48</span></div>
@@ -2260,9 +2260,9 @@ p.i-label {
     </div>
     <div class="tile" data-live="gold">
       <div class="k">黃金 COMEX</div>
-      <div class="v">3,639.60</div>
-      <div class="d">周五官方 ＋2.94%</div>
-      <div class="s">COMEX 12 月周五官方結算 3,639.60（對周三官方 3,535.80 升 103.80／2.94%；道瓊斯 Data Talk）<br/>1/29 期貨高 5,586.2</div>
+      <div class="v">3,647.00</div>
+      <div class="d">08:00 ET 盤中 ＋3.14%，非官方結算</div>
+      <div class="s">盤中 3,647.00；CNBC 3647.00；Yahoo 3639.60。上一官方數字仍為 3,639.60</div>
       <div class="range-wrap">
         <div class="range-bar"><div class="range-dot" style="left:65%;" title="3,639.60 對 1 月高 5,586.2"></div></div>
         <div class="range-labels"><span>周三 3,535.80</span><span>1 月高 5,586.2</span></div>
@@ -2270,9 +2270,9 @@ p.i-label {
     </div>
     <div class="tile" data-live="silver">
       <div class="k">白銀 COMEX</div>
-      <div class="v">43.167</div>
-      <div class="d">周五官方 ＋7.76%</div>
-      <div class="s">COMEX 12 月周五官方結算 43.167（對周三官方 40.058 升 3.109／7.76%；道瓊斯 Data Talk）<br/>1/29 高 121.30</div>
+      <div class="v">43.540</div>
+      <div class="d">08:00 ET 盤中 ＋8.69%，非官方結算</div>
+      <div class="s">盤中 43.540；CNBC 43.540；Yahoo 43.167。上一官方數字仍為 43.167</div>
       <div class="range-wrap">
         <div class="range-bar"><div class="range-dot" style="left:36%;" title="43.167 對 1 月高 121.30"></div></div>
         <div class="range-labels"><span>周三 40.058</span><span>1 月高 121.30</span></div>
@@ -2283,9 +2283,9 @@ p.i-label {
   <div class="grid g3" style="margin-top:12px;">
     <div class="tile" data-live="dxy">
       <div class="k">美元指數 DXY</div>
-      <div class="v">104.04</div>
-      <div class="d">周五官方 ＋0.36%</div>
-      <div class="s">CNBC 周五官方 104.035，取兩位小數 104.04（較周三 103.665／103.67 升約 0.36%）<br/>Yahoo DX-Y.NYB 日線 104.014，輕微差異，本頁採用 CNBC 兩位小數並標明分歧</div>
+      <div class="v">104.33</div>
+      <div class="d">08:00 ET 盤中 ＋0.64%，非官方結算</div>
+      <div class="s">盤中 104.33；CNBC 104.327；Yahoo 104.30。上一官方數字仍為 104.04</div>
       <div class="range-wrap">
         <div class="range-bar"><div class="range-dot" style="left:55%;" title="104.04"></div></div>
         <div class="range-labels"><span>周五 104.04</span><span>周三 103.67</span></div>
@@ -2293,9 +2293,9 @@ p.i-label {
     </div>
     <div class="tile" data-live="jpy">
       <div class="k">美元／日圓</div>
-      <div class="v">159.281</div>
-      <div class="d">周五 Yahoo 收市</div>
-      <div class="s">Yahoo 周五收 159.281；CNBC 16:59 ET 為 159.55，兩者不一致，本頁採用 Yahoo 日線並標明分歧<br/>13 日高 160.18｜2026 高 163.98（7/23）</div>
+      <div class="v">159.633</div>
+      <div class="d">08:00 ET 盤中 ＋0.23%，非官方結算</div>
+      <div class="s">盤中 159.633；CNBC 159.620；Yahoo 159.633。上一官方數字仍為 159.281</div>
       <div class="range-wrap">
         <div class="range-bar"><div class="range-dot" style="left:97%;" title="159.281 對 2026 高 163.98"></div></div>
         <div class="range-labels"><span>Yahoo 周五 159.281</span><span>2026 高 163.98</span></div>
@@ -2303,9 +2303,9 @@ p.i-label {
     </div>
     <div class="tile" data-live="cnh">
       <div class="k">離岸人民幣（USD/CNH）</div>
-      <div class="v">6.6542</div>
-      <div class="d">周五外匯時段收市</div>
-      <div class="s">Yahoo CNH=X 周五外匯時段收市 6.6542（較其前收 6.6587 跌 0.0045／0.07%）<br/>CNBC CNH= 16:59 ET 為 6.6551，與 Yahoo 輕微不一致，本頁採用 Yahoo 日線並標明分歧<br/>離岸報價不是在岸官方中間價，亦不是期貨結算，亦不是 PBOC 中間價</div>
+      <div class="v">6.6543</div>
+      <div class="d">08:00 ET 盤中 −0.07%，非官方結算</div>
+      <div class="s">盤中 6.6543；CNBC 6.6551；Yahoo 6.6543。上一官方數字仍為 6.6542</div>
       <div class="range-wrap">
         <div class="range-bar"><div class="range-dot" style="left:6%;" title="6.6542 對 2026 高 7.00"></div></div>
         <div class="range-labels"><span>Yahoo 前收 6.6587</span><span>2026 高 7.00（CNBC 1/8）</span></div>
