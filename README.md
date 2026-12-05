@@ -10,7 +10,7 @@ This is not investment advice.
 
 ## Reading the page
 
-Analysis is chart-first. Each analysis block keeps its title on the page and puts the longer write-up behind a parenthetical **（i）** in Chinese and **(i)** in English, set in plain text next to that title. Hover the (i) to open the detail. On a phone, tap the (i) to open it, then tap it again or tap outside to close. The control is a keyboard button named 詳情 / Details. A printed page still includes the full text: print expands every detail instead of leaving it hidden. Numeric tiles, tables, figure captions, date chips, the holdings selector, and the header disclaimer 「非投資建議」 / “Not investment advice” stay on the page. The bottom Important disclaimer uses the same title+(i): the label stays visible and the paragraph opens on hover or tap.
+Analysis is chart-first. Each analysis block keeps its title on the page and puts the longer write-up behind a parenthetical **（i）** in Chinese and **(i)** in English, set in plain text next to that title. Hover the (i) to open the detail. On a phone, tap the (i) to open it, then tap it again or tap outside to close. The control is a keyboard button named 詳情 / Details. A printed page still includes the full text: print expands every detail instead of leaving it hidden. Numeric tiles, tables, figure captions, date chips, the holdings selector, and the header disclaimer 「非投資建議」 / “Not investment advice” stay on the page.
 
 ## Automatic updates
 
