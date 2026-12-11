@@ -20,6 +20,9 @@ import nyse_calendar as cal
 import status_text as st
 
 ROOT = Path(__file__).resolve().parents[1]
+# Frozen at the Friday 27 Nov 2026 early close so Quote/Patch/Status tests do not
+# break when official-snapshot.json advances on the schedule.
+FIXTURE_SNAPSHOT = ROOT / "data" / "test-fixture-snapshot.json"
 NY = cal.NY
 
 
@@ -127,9 +130,31 @@ def bumped_quotes(snapshot, session, factor="1.01"):
     return {"cnbc": cnbc, "yahoo": yahoo}
 
 
+class YahooBarTests(unittest.TestCase):
+    def test_fx_daily_bar_matches_utc_session_date(self):
+        # Yahoo FX daily bars are stamped 19:00 ET on the prior evening, so the
+        # bar for session D carries local date D-1 and UTC date D. The first
+        # chronological match must be that completed bar, not the bar that
+        # starts at 19:00 ET on D (which runs into the next day).
+        bars = [
+            (cal.date(2026, 12, 8), cal.date(2026, 12, 9), Decimal("160.734")),
+            (cal.date(2026, 12, 9), cal.date(2026, 12, 10), Decimal("161.094")),
+            (cal.date(2026, 12, 10), cal.date(2026, 12, 11), Decimal("161.113")),
+        ]
+        self.assertEqual(mu.yahoo_close_on(bars, cal.date(2026, 12, 10)), Decimal("161.094"))
+        self.assertEqual(mu.yahoo_close_on(bars, cal.date(2026, 12, 9)), Decimal("160.734"))
+
+    def test_equity_daily_bar_matches_local_session_date(self):
+        bars = [
+            (cal.date(2026, 12, 9), cal.date(2026, 12, 9), Decimal("7258.07")),
+            (cal.date(2026, 12, 10), cal.date(2026, 12, 10), Decimal("7046.57")),
+        ]
+        self.assertEqual(mu.yahoo_close_on(bars, cal.date(2026, 12, 10)), Decimal("7046.57"))
+
+
 class QuoteTests(unittest.TestCase):
     def setUp(self):
-        self.snap = mu.load_snapshot(ROOT / "data" / "official-snapshot.json")
+        self.snap = mu.load_snapshot(FIXTURE_SNAPSHOT)
         self.session = cal.date(2026, 11, 30)
         self.decision = mu.decide(ny(2026, 11, 30, 16, 20), "post-close", False)
 
@@ -200,7 +225,7 @@ class QuoteTests(unittest.TestCase):
 
 class PatchTests(unittest.TestCase):
     def setUp(self):
-        self.snap = mu.load_snapshot(ROOT / "data" / "official-snapshot.json")
+        self.snap = mu.load_snapshot(FIXTURE_SNAPSHOT)
         self.pages = load_pages()
 
     def test_render_keeps_protected_content_and_repairs_tiles(self):
@@ -259,7 +284,7 @@ class PatchTests(unittest.TestCase):
 
 class StatusTests(unittest.TestCase):
     def setUp(self):
-        self.snap = mu.load_snapshot(ROOT / "data" / "official-snapshot.json")
+        self.snap = mu.load_snapshot(FIXTURE_SNAPSHOT)
         self.pages = load_pages()
 
     def test_vix_bands_and_recapture_and_new_high(self):
