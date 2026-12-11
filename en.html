@@ -1531,20 +1531,20 @@ p.i-label {
         <div>
           <p class="eyebrow">QS｜US market briefing · Hong Kong｜en · On-screen dashboard</p>
           <h1>US Market Update Dashboard</h1>
-          <p class="header-sub">Equities are the official Thursday 10 December close, 16:00 ET</p>
+          <p class="header-sub">Equities are the official Friday 11 December close, 16:00 ET</p>
         </div>
       </div>
       <div class="header-actions">
-        <div class="period">As of　Equities 2026-12-10 16:00 ET　·　Cross-asset same timestamp　·　Macro unchanged</div>
+        <div class="period">As of　Equities 2026-12-11 16:00 ET　·　Cross-asset same timestamp　·　Macro unchanged</div>
         <span class="disclaimer-pill">Not investment advice</span>
         <button type="button" class="btn-export" onclick="window.print()">Export PDF</button>
         <button type="button" class="btn-refresh" id="quote-refresh-btn">Refresh quotes</button>
       </div>
     </div>
-    <div class="quote-status-row"><span id="quote-status" class="quote-status" data-snapshot-date="2026-12-10" data-snapshot-close="16:00" data-snapshot-job="morning">Data: official Thursday 10 December close, 16:00 ET (can update when opened)</span></div>
+    <div class="quote-status-row"><span id="quote-status" class="quote-status" data-snapshot-date="2026-12-11" data-snapshot-close="16:00" data-snapshot-job="post-close">Data: official Friday 11 December close, 16:00 ET (can update when opened)</span></div>
       <div class="asof-row" aria-label="As of">
-      <span class="asof"><b>Equities / VIX / breadth</b>　official Thursday 10 December close, 16:00 ET</span>
-      <span class="asof"><b>Cross-asset</b>　08:00 ET intraday, not an equity official close and not treated as an official settle unless labeled</span>
+      <span class="asof"><b>Equities / VIX / breadth</b>　official Friday 11 December close, 16:00 ET</span>
+      <span class="asof"><b>Cross-asset</b>　Official settlement / FX-session close, same timestamp</span>
       <span class="asof"><b>HY OAS</b>　2026-11-26 (latest official 377 bps, same as the 25th; the 27 Nov official print is still unpublished)</span>
       <span class="asof"><b>10-year</b>　2026-11-27 official Treasury (4.94%, 9 bp above the 25th)</span>
       <span class="asof"><b>CPI／PPI／NFP</b>　CPI is official BLS November 2026 (released 10 Dec); NFP is official BLS November 2026 (released 4 Dec); PPI remains official October (as of 11 Dec, Hong Kong)</span>
@@ -1566,47 +1566,47 @@ p.i-label {
 
 <main>
 <p class="i-label">Auto-updated snapshot<button type="button" class="i-btn" aria-expanded="false" aria-controls="auto-snapshot-note" aria-label="Details"><span class="i-mark" aria-hidden="true">(i)</span></button></p>
-<p class="note i-pop" id="auto-snapshot-note" role="note" hidden>Auto-updated snapshot: official closes for equities, VIX, the 11 sector SPDRs, and SPY / QQQ / RSP / QQEW / SPYM are the official Thursday 10 December close, 16:00 ET. Factual status lines (correction zone, VIX band, stored 5 Nov 2026 anchors, stored streaks, and the sector leader/laggard) follow those closes. The 08:00 ET run refreshes cross-assets only and does not rewrite equity or VIX status from overnight prints. The bottom call, probabilities, commentary, GDP, PCE, CPI, PPI, NFP, official HY OAS, ChartRow breadth, SSGA holding weights, and official Treasury cash yields stay on the last human edition. A cross-asset tile marked intraday is not an official settlement.</p>
+<p class="note i-pop" id="auto-snapshot-note" role="note" hidden>Auto-updated snapshot: official closes for equities, VIX, the 11 sector SPDRs, and SPY / QQQ / RSP / QQEW / SPYM are the official Friday 11 December close, 16:00 ET. Factual status lines (correction zone, VIX band, stored 5 Nov 2026 anchors, stored streaks, and the sector leader/laggard) follow those closes. The 08:00 ET run refreshes cross-assets only and does not rewrite equity or VIX status from overnight prints. The bottom call, probabilities, commentary, GDP, PCE, CPI, PPI, NFP, official HY OAS, ChartRow breadth, SSGA holding weights, and official Treasury cash yields stay on the last human edition.</p>
 
 <!-- ===================== Overview ===================== -->
 <section class="block" id="overview">
   <div class="sec-head">
     <span class="num">01</span>
     <h2>Overview</h2>
-    <span class="hint">Official close snapshot ｜ official Thursday 10 December close, 16:00 ET</span>
+    <span class="hint">Official close snapshot ｜ official Friday 11 December close, 16:00 ET</span>
   </div>
 
   <div class="grid g6">
-    <div class="tile hero" data-live="spx">
+    <div class="tile hero up-card" data-live="spx">
       <div class="tile-top"><span class="ico" aria-hidden="true"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 15 8 10 12 12 17 5"/><circle cx="17" cy="5" r="1.4" fill="currentColor"/></svg></span>
         <div class="k">S&amp;P 500</div>
       </div>
-      <div class="v">7,046.57</div>
-      <span class="chg down">▼ −2.91%</span>
-      <div class="s">−9.88% ATH ｜ Outside a correction, still below the 5 Nov 2026 close</div>
+      <div class="v">7,066.17</div>
+      <span class="chg up">▲ ＋0.28%</span>
+      <div class="s">−9.63% ATH ｜ Outside a correction, still below the 5 Nov 2026 close</div>
     </div>
-    <div class="tile hero" data-live="ixic">
+    <div class="tile hero up-card" data-live="ixic">
       <div class="tile-top"><span class="ico cyan" aria-hidden="true"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 13 7 9 11 11 16 6"/><path d="M3 17h14"/></svg></span>
         <div class="k">Nasdaq</div>
       </div>
-      <div class="v">23,334.34</div>
-      <span class="chg down">▼ −3.03%</span>
-      <div class="s">−15.45% ATH ｜ In a correction, still below the 5 Nov 2026 close</div>
+      <div class="v">23,587.96</div>
+      <span class="chg up">▲ ＋1.09%</span>
+      <div class="s">−14.54% ATH ｜ In a correction, still below the 5 Nov 2026 close</div>
     </div>
     <div class="tile hero" data-live="vix">
       <div class="tile-top"><span class="ico green" aria-hidden="true"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><polyline points="2 12 6 12 8 6 11 16 13 9 16 12 20 12"/></svg></span>
         <div class="k">VIX</div>
       </div>
-      <div class="v">26.23</div>
-      <span class="chg up">▲ ＋5.50 pts</span>
-      <div class="s">Inside the 25–35 mid-band ｜ No ≥40 close in the last 14 sessions</div>
+      <div class="v">23.25</div>
+      <span class="chg down">▼ −2.98 pts</span>
+      <div class="s">Out of the 25–35 mid-band, not yet below 20 ｜ No ≥40 close in the last 14 sessions</div>
     </div>
     <div class="tile hero" data-live="dxy">
       <div class="tile-top"><span class="ico cyan" aria-hidden="true"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v14M8.5 7.2c1.2-1 3.8-1 5 0s1.2 2.6 0 3.6c-1.2 1-3.8 1-5 0M8.5 10.8c1.2-1 3.8-1 5 0s1.2 2.6 0 3.6c-1.2 1-3.8 1-5 0"/></svg></span>
         <div class="k">DXY</div>
       </div>
-      <div class="v">105.22</div>
-      <span class="chg up">▲ ＋0.54%</span>
+      <div class="v">105.48</div>
+      <span class="chg down">▼ −0.18%</span>
       <div class="s">Intraday 105.22; CNBC 105.223; Yahoo 105.16. Last official figure remains 105.67</div>
     </div>
     <div class="tile hero warn-card">
@@ -1637,14 +1637,14 @@ p.i-label {
     <div class="panel-chart" id="vix-chart-panel">
           <div class="chart-tooltip" id="vix-tooltip"></div>
           <div class="pc-head">
-            <div class="pc-title-row"><p class="pc-title">VIX Path · 14 Session Closes (10–3 December, Interactive)</p><button type="button" class="i-btn" aria-expanded="false" aria-controls="info-2" aria-label="Details"><span class="i-mark" aria-hidden="true">(i)</span></button></div>
+            <div class="pc-title-row"><p class="pc-title">VIX Path · 14 Session Closes (18–11 December, Interactive)</p><button type="button" class="i-btn" aria-expanded="false" aria-controls="info-2" aria-label="Details"><span class="i-mark" aria-hidden="true">(i)</span></button></div>
             <div class="pc-legend">
               <span><i class="swatch"></i>Close</span>
               <span><i class="swatch warn-dash"></i>Mid-range 25</span>
               <span><i class="swatch dash"></i>Panic 40</span>
             </div>
           </div>
-          <svg id="vix-svg" viewBox="0 0 650 265" role="img" aria-label="Interactive VIX 14-session path from 17 November close of 25.46 to 10 December close of 26.23">
+          <svg id="vix-svg" viewBox="0 0 650 265" role="img" aria-label="Interactive VIX 14-session path from 18 November close of 24.56 to 11 December close of 23.25">
             <defs>
               <linearGradient id="vixAreaGrad" x1="0" y1="0" x2="0" y2="1">
                 <stop offset="0%" stop-color="#D95D24" stop-opacity="0.34"/>
@@ -1714,13 +1714,13 @@ p.i-label {
             <tr><th>Asset</th><th>Level</th><th>vs high / comparison</th><th>Status</th></tr>
           </thead>
           <tbody>
-            <tr><td>S&amp;P 500</td><td class="now">7,046.57</td><td>−9.88% ATH</td><td><span class="pill" data-status="overview-spx">Outside a correction, still below the 5 Nov 2026 close</span></td></tr>
-            <tr><td>Dow</td><td class="now">49,148.59</td><td>−9.57% ATH</td><td><span class="pill" data-status="overview-dji">Outside a correction, down 2 days</span></td></tr>
-            <tr><td>Nasdaq</td><td class="now">23,334.34</td><td>−15.45% ATH</td><td><span class="pill" data-status="overview-ixic">In a correction, still below the 5 Nov 2026 close</span></td></tr>
-            <tr><td>NDX／QQQ</td><td class="now">25,980.12／632.60</td><td>−16.80%／−16.73%</td><td><span class="pill" data-status="overview-ndx">In a correction</span></td></tr>
-            <tr><td>SOX</td><td class="now">8,794.95</td><td>−39.90% ATH</td><td><span class="pill deep" data-status="overview-sox">Drawdown deeper than 20%</span></td></tr>
-            <tr><td>RSP equal-weight</td><td class="now">212.25</td><td>−4.96% ATH</td><td><span class="pill ok" data-status="overview-rsp">Shallower than cap-weighted</span></td></tr>
-            <tr><td>VIX</td><td class="now">26.23</td><td><span data-status="vix-path40">No ≥40 close in the last 14 sessions</span></td><td><span class="pill" data-status="overview-vix">Inside the 25–35 mid-band</span></td></tr>
+            <tr><td>S&amp;P 500</td><td class="now">7,066.17</td><td>−9.63% ATH</td><td><span class="pill" data-status="overview-spx">Outside a correction, still below the 5 Nov 2026 close</span></td></tr>
+            <tr><td>Dow</td><td class="now">48,993.88</td><td>−9.85% ATH</td><td><span class="pill" data-status="overview-dji">Outside a correction, down 3 days</span></td></tr>
+            <tr><td>Nasdaq</td><td class="now">23,587.96</td><td>−14.54% ATH</td><td><span class="pill" data-status="overview-ixic">In a correction, still below the 5 Nov 2026 close</span></td></tr>
+            <tr><td>NDX／QQQ</td><td class="now">26,312.85／640.57</td><td>−15.73%／−15.68%</td><td><span class="pill" data-status="overview-ndx">In a correction</span></td></tr>
+            <tr><td>SOX</td><td class="now">9,167.84</td><td>−37.36% ATH</td><td><span class="pill deep" data-status="overview-sox">Drawdown deeper than 20%</span></td></tr>
+            <tr><td>RSP equal-weight</td><td class="now">211.91</td><td>−5.12% ATH</td><td><span class="pill ok" data-status="overview-rsp">Shallower than cap-weighted</span></td></tr>
+            <tr><td>VIX</td><td class="now">23.25</td><td><span data-status="vix-path40">No ≥40 close in the last 14 sessions</span></td><td><span class="pill" data-status="overview-vix">Out of the 25–35 mid-band, not yet below 20</span></td></tr>
             <tr><td>HY OAS</td><td class="now">372 bps</td><td>9 bps wider vs the 23rd (official 24 Nov; 25 Nov not yet published)</td><td><span class="pill watch">Elevated but not crisis-level</span></td></tr>
 </tbody>
         </table>
@@ -1769,13 +1769,13 @@ p.i-label {
   <div class="sec-head">
     <span class="num">02</span>
     <h2>Major index tracker<button type="button" class="i-btn" aria-expanded="false" aria-controls="info-4" aria-label="Details"><span class="i-mark" aria-hidden="true">(i)</span></button></h2>
-    <span class="hint">Official close snapshot ｜ official Thursday 10 December close, 16:00 ET</span>
+    <span class="hint">Official close snapshot ｜ official Friday 11 December close, 16:00 ET</span>
   </div>
   <div class="i-pop" id="info-4" role="note" hidden><p class="lead in-pop">The S&amp;P 500’s official Friday early close was 7,297.49 (+1.60%, +114.71 points), still outside a formal correction (−6.67% from the 6 October closing high) and tighter than Wednesday’s −8.14%. The Dow at 50,774.94 (+1.18%) is up for a fourth session and still outside a correction (−6.58%). The Nasdaq Composite at 24,129.50 (+2.31%, −12.57% ATH) and the Nasdaq-100 (26,726.39, +2.61%, −14.41% ATH) both rose and remain in a formal correction; the Nasdaq-100 has recaptured its 5 November close. SOX at 9,186.71 (+4.69%) is −37.23% from its ATH and also above its 5 November close. The Russell 2000 at 2,750.30 (+1.71%) is up for a fourth session and has recaptured its 5 November close. The VIX at 23.81 (−15.84% versus Wednesday’s official 28.29) has left the 25–35 mid-range but remains above 20. Period start dates have been re-selected for the Friday early close: 1-day 25 November; 5-day 19 November; 1-month 27 October; 3-month 27 August; 6-month 27 May; year-to-date 31 December 2025; 1-year 26 November 2025 (27 November 2025 was Thanksgiving, market closed); 5-year 26 November 2021.</p></div>
 <!-- Visual Drawdown from Closing ATH Chart -->
   <div class="panel-chart" style="margin-bottom: 14px;">
     <div class="pc-head">
-      <p class="pc-title" id="ath-chart-title">Distance from closing ATH · As of Thursday 10 December close</p>
+      <p class="pc-title" id="ath-chart-title">Distance from closing ATH · As of Friday 11 December close</p>
       <div class="pc-legend">
         <span><i class="swatch" style="background:#0D7A5F"></i>Outside Correction (&gt;−10%)</span>
         <span><i class="swatch" style="background:#D95D24"></i>Formal Correction (−10% to −20%)</span>
@@ -1802,8 +1802,8 @@ p.i-label {
 
       <!-- 1. RSP Equal-Weight: -2.22% (26.64px) -->
       <text x="195" y="31" text-anchor="end" fill="#0F172A" font-size="11.5" font-weight="700">RSP Equal-Weight</text>
-      <rect x="700.48" y="19" width="59.52" height="17" rx="4" fill="#0D7A5F"/>
-      <text x="692.48" y="31" text-anchor="end" fill="#0D7A5F" font-size="11" font-weight="800">−4.96%</text>
+      <rect x="698.56" y="19" width="61.44" height="17" rx="4" fill="#0D7A5F"/>
+      <text x="690.56" y="31" text-anchor="end" fill="#0D7A5F" font-size="11" font-weight="800">−5.12%</text>
 
       <!-- 2. S&P 500: -6.67% (80.04px) -->
       <text x="195" y="58" text-anchor="end" fill="#0F172A" font-size="11.5" font-weight="700">S&amp;P 500 (7,297.49)</text>
@@ -1847,20 +1847,20 @@ p.i-label {
     <button type="button" role="tab" aria-selected="false" data-tabs="idx-track" data-period="1Y">1Y</button>
     <button type="button" role="tab" aria-selected="false" data-tabs="idx-track" data-period="5Y">5Y</button>
   </div>
-  <div class="chip-row"><span class="asof-chip" id="idx-asof">From 9 December close → 10 December close</span><span class="asof-chip" id="idx-date" data-status="idx-date">Last-price date is 10 December</span></div>
+  <div class="chip-row"><span class="asof-chip" id="idx-asof">From 10 December close → 11 December close</span><span class="asof-chip" id="idx-date" data-status="idx-date">Last-price date is 11 December</span></div>
   <div class="table-wrap">
     <table class="prints compact" id="idx-table">
       <thead>
         <tr><th>Rank</th><th>Index</th><th class="num">Last</th><th class="num">Start</th><th class="num">Change</th><th class="num">Change %</th><th>vs closing ATH</th></tr>
       </thead>
       <tbody id="idx-body">
-            <tr><td>1</td><td>S&amp;P 500</td><td class="num now">7,046.57</td><td class="num">7,258.07</td><td class="num down">−211.50</td><td class="num down">−2.91%</td><td>−9.88% (6 Oct 2026: 7,818.93)</td></tr>
-            <tr><td>2</td><td>Russell 2000</td><td class="num now">2,653.03</td><td class="num">2,734.86</td><td class="num down">−81.83</td><td class="num down">−2.99%</td><td>−13.54% (14 Aug 2026: 3,068.42)</td></tr>
-            <tr><td>3</td><td>Nasdaq Composite</td><td class="num now">23,334.34</td><td class="num">24,063.38</td><td class="num down">−729.04</td><td class="num down">−3.03%</td><td>−15.45% (6 Oct 2026: 27,599.79)</td></tr>
-            <tr><td>4</td><td>Dow</td><td class="num now">49,148.59</td><td class="num">50,735.17</td><td class="num down">−1,586.58</td><td class="num down">−3.13%</td><td>−9.57% (5 Aug 2026: 54,349.12)</td></tr>
-            <tr><td>5</td><td>Nasdaq-100 (NDX)</td><td class="num now">25,980.12</td><td class="num">26,852.44</td><td class="num down">−872.32</td><td class="num down">−3.25%</td><td>−16.80% (6 Oct 2026: 31,224.47)</td></tr>
-            <tr><td>6</td><td>PHLX Semiconductor (SOX)</td><td class="num now">8,794.95</td><td class="num">9,228.14</td><td class="num down">−433.19</td><td class="num down">−4.69%</td><td>−39.90% (22 Jun 2026: 14,634.72)</td></tr>
-            <tr class="pin"><td>—</td><td>VIX (volatility index)</td><td class="num now">26.23</td><td class="num">20.73</td><td class="num up">＋5.50</td><td class="num up">＋26.53%</td><td>n/a (volatility index)</td></tr>
+            <tr><td>1</td><td>PHLX Semiconductor (SOX)</td><td class="num now">9,167.84</td><td class="num">8,794.95</td><td class="num up">＋372.89</td><td class="num up">＋4.24%</td><td>−37.36% (22 Jun 2026: 14,634.72)</td></tr>
+            <tr><td>2</td><td>Nasdaq-100 (NDX)</td><td class="num now">26,312.85</td><td class="num">25,980.12</td><td class="num up">＋332.73</td><td class="num up">＋1.28%</td><td>−15.73% (6 Oct 2026: 31,224.47)</td></tr>
+            <tr><td>3</td><td>Nasdaq Composite</td><td class="num now">23,587.96</td><td class="num">23,334.34</td><td class="num up">＋253.62</td><td class="num up">＋1.09%</td><td>−14.54% (6 Oct 2026: 27,599.79)</td></tr>
+            <tr><td>4</td><td>S&amp;P 500</td><td class="num now">7,066.17</td><td class="num">7,046.57</td><td class="num up">＋19.60</td><td class="num up">＋0.28%</td><td>−9.63% (6 Oct 2026: 7,818.93)</td></tr>
+            <tr><td>5</td><td>Russell 2000</td><td class="num now">2,646.16</td><td class="num">2,653.03</td><td class="num down">−6.87</td><td class="num down">−0.26%</td><td>−13.76% (14 Aug 2026: 3,068.42)</td></tr>
+            <tr><td>6</td><td>Dow</td><td class="num now">48,993.88</td><td class="num">49,148.59</td><td class="num down">−154.71</td><td class="num down">−0.31%</td><td>−9.85% (5 Aug 2026: 54,349.12)</td></tr>
+            <tr class="pin"><td>—</td><td>VIX (volatility index)</td><td class="num now">23.25</td><td class="num">26.23</td><td class="num down">−2.98</td><td class="num down">−11.36%</td><td>n/a (volatility index)</td></tr>
           </tbody>
     </table>
   </div>
@@ -1895,17 +1895,17 @@ p.i-label {
   <div class="i-pop" id="info-5" role="note" hidden><p class="lead in-pop">Eight of the 11 Select Sector SPDRs rose on Wednesday: Materials (XLB 51.21, +2.07%) led, followed by Real Estate (XLRE 43.86, +0.92%) and Communication Services (XLC 105.38, +0.89%); Industrials (XLI 162.95, +0.83%) and Energy (XLE 60.90, +0.74%) also advanced. The clear laggard was Technology (XLK 155.79, <strong>−0.83%</strong>); Health Care (XLV 183.68, −0.56%) and Consumer Discretionary (XLY 117.49, −0.20%) also fell. SPYM at 84.37 (−0.28%) moved in line with the S&amp;P. XLK’s distance from the 6 October closing high of 202.00 widened further to <strong>−22.88%</strong>, remaining in a sector-level closing 20%+ bear-market drawdown (Tuesday was −22.23%). XLRE is −15.34% from its closing ATH of 51.81 (31 December 2021), not from the 2026 high of 46.01. The year-to-date leader is still Energy (XLE +36.21%), followed by Consumer Staples (XLP +18.82%) and Health Care (XLV +18.66%). The latest official holdings file is dated 24 November (newer than the 23 November file used in the prior edition); the single-stock 1-day snapshot is Wednesday versus Tuesday’s close.</p></div>
 <h3 class="sub">Friday early-close snapshot (27 November)</h3>
       <div class="sec-tiles" role="list">
-<div class="sec-tile down-tile" role="listitem" data-live="xlb"><div class="tk">XLB</div><div class="sn">Materials</div><div class="pc down">−3.92%</div><div class="ao">10 December close 49.75</div></div>
-<div class="sec-tile down-tile" role="listitem" data-live="xlre"><div class="tk">XLRE</div><div class="sn">Real Estate</div><div class="pc down">−1.88%</div><div class="ao">10 December close 43.37</div></div>
-<div class="sec-tile down-tile" role="listitem" data-live="xlc"><div class="tk">XLC</div><div class="sn">Communication Services</div><div class="pc down">−1.63%</div><div class="ao">10 December close 109.53</div></div>
-<div class="sec-tile down-tile" role="listitem" data-live="xli"><div class="tk">XLI</div><div class="sn">Industrials</div><div class="pc down">−3.63%</div><div class="ao">10 December close 162.46</div></div>
-<div class="sec-tile down-tile" role="listitem" data-live="xle"><div class="tk">XLE</div><div class="sn">Energy</div><div class="pc down">−1.64%</div><div class="ao">10 December close 61.79</div></div>
-<div class="sec-tile down-tile" role="listitem" data-live="xlf"><div class="tk">XLF</div><div class="sn">Financials</div><div class="pc down">−2.72%</div><div class="ao">10 December close 54.67</div></div>
-<div class="sec-tile down-tile" role="listitem" data-live="xlu"><div class="tk">XLU</div><div class="sn">Utilities</div><div class="pc down">−1.92%</div><div class="ao">10 December close 42.88</div></div>
-<div class="sec-tile down-tile" role="listitem" data-live="xlp"><div class="tk">XLP</div><div class="sn">Consumer Staples</div><div class="pc down">−1.62%</div><div class="ao">10 December close 89.91</div></div>
-<div class="sec-tile down-tile" role="listitem" data-live="xly"><div class="tk">XLY</div><div class="sn">Consumer Discretionary</div><div class="pc down">−2.01%</div><div class="ao">10 December close 114.36</div></div>
-<div class="sec-tile down-tile" role="listitem" data-live="xlv"><div class="tk">XLV</div><div class="sn">Health Care</div><div class="pc down">−2.27%</div><div class="ao">10 December close 179.64</div></div>
-<div class="sec-tile down-tile" role="listitem" data-live="xlk"><div class="tk">XLK</div><div class="sn">Technology</div><div class="pc down">−4.15%</div><div class="ao">10 December close 154.20</div></div>
+<div class="sec-tile up-tile" role="listitem" data-live="xlb"><div class="tk">XLB</div><div class="sn">Materials</div><div class="pc up">＋0.22%</div><div class="ao">11 December close 49.86</div></div>
+<div class="sec-tile up-tile" role="listitem" data-live="xlre"><div class="tk">XLRE</div><div class="sn">Real Estate</div><div class="pc up">＋0.46%</div><div class="ao">11 December close 43.57</div></div>
+<div class="sec-tile up-tile" role="listitem" data-live="xlc"><div class="tk">XLC</div><div class="sn">Communication Services</div><div class="pc up">＋1.32%</div><div class="ao">11 December close 110.98</div></div>
+<div class="sec-tile up-tile" role="listitem" data-live="xli"><div class="tk">XLI</div><div class="sn">Industrials</div><div class="pc up">＋0.66%</div><div class="ao">11 December close 163.53</div></div>
+<div class="sec-tile down-tile" role="listitem" data-live="xle"><div class="tk">XLE</div><div class="sn">Energy</div><div class="pc down">−4.81%</div><div class="ao">11 December close 58.82</div></div>
+<div class="sec-tile down-tile" role="listitem" data-live="xlf"><div class="tk">XLF</div><div class="sn">Financials</div><div class="pc down">−0.66%</div><div class="ao">11 December close 54.31</div></div>
+<div class="sec-tile down-tile" role="listitem" data-live="xlu"><div class="tk">XLU</div><div class="sn">Utilities</div><div class="pc down">−2.50%</div><div class="ao">11 December close 41.81</div></div>
+<div class="sec-tile down-tile" role="listitem" data-live="xlp"><div class="tk">XLP</div><div class="sn">Consumer Staples</div><div class="pc down">−0.70%</div><div class="ao">11 December close 89.28</div></div>
+<div class="sec-tile up-tile" role="listitem" data-live="xly"><div class="tk">XLY</div><div class="sn">Consumer Discretionary</div><div class="pc up">＋0.80%</div><div class="ao">11 December close 115.27</div></div>
+<div class="sec-tile down-tile" role="listitem" data-live="xlv"><div class="tk">XLV</div><div class="sn">Health Care</div><div class="pc down">−0.10%</div><div class="ao">11 December close 179.46</div></div>
+<div class="sec-tile up-tile" role="listitem" data-live="xlk"><div class="tk">XLK</div><div class="sn">Technology</div><div class="pc up">＋1.21%</div><div class="ao">11 December close 156.07</div></div>
 </div>
   <h3 class="sub">Overview · ranked by change %, high to low</h3>
     <div class="subnav" role="tablist" aria-label="Sector periods">
@@ -1918,7 +1918,7 @@ p.i-label {
     <button type="button" role="tab" aria-selected="false" data-tabs="sec-track" data-period="1Y">1Y</button>
     <button type="button" role="tab" aria-selected="false" data-tabs="sec-track" data-period="5Y">5Y</button>
   </div>
-  <div class="chip-row"><span class="asof-chip" id="sec-asof">From 9 December close → 10 December close</span><span class="asof-chip" id="sec-date" data-status="sec-date">Last-price date is 10 December</span><span class="asof-chip" id="sec-rank" data-status="sec-rank">Smallest decline XLP −1.62% ｜ Largest decline XLK −4.15%</span></div>
+  <div class="chip-row"><span class="asof-chip" id="sec-asof">From 10 December close → 11 December close</span><span class="asof-chip" id="sec-date" data-status="sec-date">Last-price date is 11 December</span><span class="asof-chip" id="sec-rank" data-status="sec-rank">Leader XLC ＋1.32% ｜ Laggard XLE −4.81%</span></div>
 
   <!-- Interactive Sector Diverging Bar Chart -->
   <div class="panel-chart" style="margin-bottom: 14px;">
@@ -1938,18 +1938,18 @@ p.i-label {
         <tr><th>Rank</th><th>Ticker</th><th>Sector</th><th class="num">Last ($)</th><th class="num">Start ($)</th><th class="num">Change ($)</th><th class="num">Change %</th></tr>
       </thead>
       <tbody id="sec-body">
-            <tr><td>1</td><td>XLP</td><td>Consumer Staples</td><td class="num now">89.91</td><td class="num">91.39</td><td class="num down">−1.48</td><td class="num down">−1.62%</td></tr>
-            <tr><td>2</td><td>XLC</td><td>Communication Services</td><td class="num now">109.53</td><td class="num">111.34</td><td class="num down">−1.81</td><td class="num down">−1.63%</td></tr>
-            <tr><td>3</td><td>XLE</td><td>Energy</td><td class="num now">61.79</td><td class="num">62.82</td><td class="num down">−1.03</td><td class="num down">−1.64%</td></tr>
-            <tr><td>4</td><td>XLRE</td><td>Real Estate</td><td class="num now">43.37</td><td class="num">44.20</td><td class="num down">−0.83</td><td class="num down">−1.88%</td></tr>
-            <tr><td>5</td><td>XLU</td><td>Utilities</td><td class="num now">42.88</td><td class="num">43.72</td><td class="num down">−0.84</td><td class="num down">−1.92%</td></tr>
-            <tr><td>6</td><td>XLY</td><td>Consumer Discretionary</td><td class="num now">114.36</td><td class="num">116.71</td><td class="num down">−2.35</td><td class="num down">−2.01%</td></tr>
-            <tr><td>7</td><td>XLV</td><td>Health Care</td><td class="num now">179.64</td><td class="num">183.81</td><td class="num down">−4.17</td><td class="num down">−2.27%</td></tr>
-            <tr><td>8</td><td>XLF</td><td>Financials</td><td class="num now">54.67</td><td class="num">56.20</td><td class="num down">−1.53</td><td class="num down">−2.72%</td></tr>
-            <tr><td>9</td><td>XLI</td><td>Industrials</td><td class="num now">162.46</td><td class="num">168.58</td><td class="num down">−6.12</td><td class="num down">−3.63%</td></tr>
-            <tr><td>10</td><td>XLB</td><td>Materials</td><td class="num now">49.75</td><td class="num">51.78</td><td class="num down">−2.03</td><td class="num down">−3.92%</td></tr>
-            <tr><td>11</td><td>XLK</td><td>Technology</td><td class="num now">154.20</td><td class="num">160.87</td><td class="num down">−6.67</td><td class="num down">−4.15%</td></tr>
-            <tr class="pin"><td>Bench</td><td>SPYM</td><td>S&amp;P 500 benchmark (SPDR Portfolio)</td><td class="num now">82.46</td><td class="num">85.29</td><td class="num down">−2.83</td><td class="num down">−3.32%</td></tr>
+            <tr><td>1</td><td>XLC</td><td>Communication Services</td><td class="num now">110.98</td><td class="num">109.53</td><td class="num up">＋1.45</td><td class="num up">＋1.32%</td></tr>
+            <tr><td>2</td><td>XLK</td><td>Technology</td><td class="num now">156.07</td><td class="num">154.20</td><td class="num up">＋1.87</td><td class="num up">＋1.21%</td></tr>
+            <tr><td>3</td><td>XLY</td><td>Consumer Discretionary</td><td class="num now">115.27</td><td class="num">114.36</td><td class="num up">＋0.91</td><td class="num up">＋0.80%</td></tr>
+            <tr><td>4</td><td>XLI</td><td>Industrials</td><td class="num now">163.53</td><td class="num">162.46</td><td class="num up">＋1.07</td><td class="num up">＋0.66%</td></tr>
+            <tr><td>5</td><td>XLRE</td><td>Real Estate</td><td class="num now">43.57</td><td class="num">43.37</td><td class="num up">＋0.20</td><td class="num up">＋0.46%</td></tr>
+            <tr><td>6</td><td>XLB</td><td>Materials</td><td class="num now">49.86</td><td class="num">49.75</td><td class="num up">＋0.11</td><td class="num up">＋0.22%</td></tr>
+            <tr><td>7</td><td>XLV</td><td>Health Care</td><td class="num now">179.46</td><td class="num">179.64</td><td class="num down">−0.18</td><td class="num down">−0.10%</td></tr>
+            <tr><td>8</td><td>XLF</td><td>Financials</td><td class="num now">54.31</td><td class="num">54.67</td><td class="num down">−0.36</td><td class="num down">−0.66%</td></tr>
+            <tr><td>9</td><td>XLP</td><td>Consumer Staples</td><td class="num now">89.28</td><td class="num">89.91</td><td class="num down">−0.63</td><td class="num down">−0.70%</td></tr>
+            <tr><td>10</td><td>XLU</td><td>Utilities</td><td class="num now">41.81</td><td class="num">42.88</td><td class="num down">−1.07</td><td class="num down">−2.50%</td></tr>
+            <tr><td>11</td><td>XLE</td><td>Energy</td><td class="num now">58.82</td><td class="num">61.79</td><td class="num down">−2.97</td><td class="num down">−4.81%</td></tr>
+            <tr class="pin"><td>Bench</td><td>SPYM</td><td>S&amp;P 500 benchmark (SPDR Portfolio)</td><td class="num now">82.69</td><td class="num">82.46</td><td class="num up">＋0.23</td><td class="num up">＋0.28%</td></tr>
           </tbody>
     </table>
   </div>
@@ -2068,45 +2068,45 @@ p.i-label {
   <div class="sec-head">
     <span class="num">04</span>
     <h2>Equities / VIX / breadth<button type="button" class="i-btn" aria-expanded="false" aria-controls="info-6" aria-label="Details"><span class="i-mark" aria-hidden="true">(i)</span></button></h2>
-    <span class="hint">Official close snapshot ｜ official Thursday 10 December close, 16:00 ET</span>
+    <span class="hint">Official close snapshot ｜ official Friday 11 December close, 16:00 ET</span>
   </div>
   <div class="i-pop" id="info-6" role="note" hidden><p class="lead in-pop">Friday was a broad post-Thanksgiving 13:00 ET early-close rally. The S&amp;P rose 1.60%, ChartRow advancers / decliners were 405／94 (81% up, 1 unchanged), and all eleven sector funds finished higher. The S&amp;P and the Dow still closed outside a formal correction, with drawdowns narrowing to −6.67% / −6.58%; the Nasdaq and the Nasdaq-100 remain inside a correction. Consecutive sessions: the S&amp;P, Nasdaq, Dow and Russell all advanced versus the prior full session on Wednesday; the Dow and the Russell are up four days in a row. VIX close path …→24.56 → 28.44 → 35.89 → 26.62 → 26.36 → 28.29 → 23.81 → <strong>18.46</strong>. The close has left the 25–35 mid-range but remains above 20. The unusually wide Monday Yahoo / Pivox range with an intraday low of 15.39 is still listed in official Cboe history and is not treated as a confirmed panic-washout print; Friday’s high / low of 27.52／23.81 did not tag 40 again.</p></div>
 <div class="grid g5">
     <div class="tile">
       <div class="k">S&amp;P 500</div>
-      <div class="v">7,046.57</div>
-      <div class="d">−9.88% ATH</div>
-      <div class="s">Thursday −2.91% · ATH 7,818.93<br/>SPY −9.71% · Outside a correction, still below the 5 Nov 2026 close</div>
+      <div class="v">7,066.17</div>
+      <div class="d">−9.63% ATH</div>
+      <div class="s">Friday ＋0.28% · ATH 7,818.93<br/>SPY −9.48% · Outside a correction, still below the 5 Nov 2026 close</div>
     </div>
     <div class="tile">
       <div class="k">Dow</div>
-      <div class="v">49,148.59</div>
-      <div class="d">−9.57% ATH</div>
-      <div class="s">Thursday −3.13% · ATH 54,349.12<br/>Outside a correction, down 2 days</div>
+      <div class="v">48,993.88</div>
+      <div class="d">−9.85% ATH</div>
+      <div class="s">Friday −0.31% · ATH 54,349.12<br/>Outside a correction, down 3 days</div>
     </div>
     <div class="tile">
       <div class="k">Nasdaq Composite</div>
-      <div class="v">23,334.34</div>
-      <div class="d">−15.45% ATH</div>
-      <div class="s">Thursday −3.03% · ATH 27,599.79<br/>In a correction, still below the 5 Nov 2026 close</div>
+      <div class="v">23,587.96</div>
+      <div class="d">−14.54% ATH</div>
+      <div class="s">Friday ＋1.09% · ATH 27,599.79<br/>In a correction, still below the 5 Nov 2026 close</div>
     </div>
     <div class="tile">
       <div class="k">NDX／QQQ</div>
-      <div class="v">25,980.12</div>
-      <div class="d">−16.80% / −16.73%</div>
-      <div class="s">Thursday −3.25% · ATH 31,224.47<br/>QQQ 632.60 (−3.23%) · −16.73% vs ATH · In a correction</div>
+      <div class="v">26,312.85</div>
+      <div class="d">−15.73% / −15.68%</div>
+      <div class="s">Friday ＋1.28% · ATH 31,224.47<br/>QQQ 640.57 (＋1.26%) · −15.68% vs ATH · In a correction</div>
     </div>
     <div class="tile">
       <div class="k">SOX semiconductors</div>
-      <div class="v">8,794.95</div>
-      <div class="d">−39.90% ATH</div>
-      <div class="s">Thursday −4.69% · ATH 14,634.72<br/>Drawdown deeper than 20%</div>
+      <div class="v">9,167.84</div>
+      <div class="d">−37.36% ATH</div>
+      <div class="s">Friday ＋4.24% · ATH 14,634.72<br/>Drawdown deeper than 20%</div>
     </div>
     <div class="tile">
       <div class="k">VIX</div>
-      <div class="v">26.23</div>
+      <div class="v">23.25</div>
       <div class="d">−4.48 pts vs Wednesday</div>
-      <div class="s">＋5.50 pts vs prior official close<br/>Inside the 25–35 mid-band; No ≥40 close in the last 14 sessions</div>
+      <div class="s">−2.98 pts vs prior official close<br/>Out of the 25–35 mid-band, not yet below 20; No ≥40 close in the last 14 sessions</div>
     </div>
     <div class="tile">
       <div class="k">HY OAS</div>
@@ -2119,7 +2119,7 @@ p.i-label {
       <div class="v">4.94%</div>
       <div class="d">Official 27 November</div>
       <div class="s">Official Treasury cash yield ｜ 9 bp above 4.85% on the 25th<br/>2-year 4.69% (8 bp above 4.61% on the 25th)</div>
-    <div class="quote-official">Market yield US10Y 4.903% (08:17 ET, not the official Treasury cash yield)</div></div>
+    <div class="quote-official">Market yield US10Y 4.899% (16:25 ET, not the official Treasury cash yield)</div></div>
     <div class="tile">
       <div class="k">Unemployment rate U-3</div>
       <div class="v">4.0%</div>
@@ -2137,7 +2137,6 @@ p.i-label {
   <div class="path" style="margin-top:12px;">
     <div class="lab">VIX path</div>
     <div class="steps n14">
-      <div class="st"><div class="dt">17 Nov</div><div class="n">25.46</div></div>
       <div class="st"><div class="dt">18 Nov</div><div class="n">24.56</div></div>
       <div class="st"><div class="dt">19 Nov</div><div class="n">28.44</div></div>
       <div class="st peak"><div class="dt">20 Nov</div><div class="n">35.89</div></div>
@@ -2151,6 +2150,7 @@ p.i-label {
       <div class="st"><div class="dt">8 Dec</div><div class="n">21.83</div></div>
       <div class="st"><div class="dt">9 Dec</div><div class="n">20.73</div></div>
       <div class="st"><div class="dt">10 Dec</div><div class="n">26.23</div></div>
+      <div class="st"><div class="dt">11 Dec</div><div class="n">23.25</div></div>
     </div>
   </div>
 
@@ -2234,15 +2234,15 @@ p.i-label {
   <div class="sec-head">
     <span class="num">05</span>
     <h2>Cross-asset<button type="button" class="i-btn" aria-expanded="false" aria-controls="info-7" aria-label="Details"><span class="i-mark" aria-hidden="true">(i)</span></button></h2>
-    <span class="hint">Official close snapshot ｜ official Thursday 10 December close, 16:00 ET</span>
+    <span class="hint">Official close snapshot ｜ official Friday 11 December close, 16:00 ET</span>
   </div>
   <div class="i-pop" id="info-7" role="note" hidden><p class="lead in-pop">Equities, VIX and Treasuries are official closes. Crude, gold and silver are shown with Friday official settlements (Brent versus Thursday’s ICE official print, because ICE Europe was open on Thanksgiving; WTI versus Wednesday’s official print, because there was no Thursday WTI settlement). DXY, USD/JPY and offshore renminbi (USD/CNH) are Friday FX-session closes, with source disagreements labelled; live quotes are not official settlements, and neither a futures print nor the onshore official central parity is treated as an offshore cash close. The 10-year is the official Treasury cash yield; Yahoo ^TNX is not used in its place (a market yield may appear only as a subline). HY OAS uses only published FRED／ICE BofA prints and is dated.</p></div>
 <div class="grid g4">
     <div class="tile" data-live="brent">
       <div class="k">Brent January</div>
-      <div class="v">85.81</div>
-      <div class="d">08:00 ET intraday −7.67%, not an official settle</div>
-      <div class="s">Intraday 85.81; CNBC 85.81; Yahoo 90.18. Last official figure remains 90.18</div>
+      <div class="v">84.77</div>
+      <div class="d">Official settle −6.00%</div>
+      <div class="s">CNBC 84.60; Yahoo 82.83</div>
       <div class="range-wrap">
         <div class="range-bar"><div class="range-dot" style="left:76%;" title="95.44 vs 2026 high 126.10"></div></div>
         <div class="range-labels"><span>Thursday 96.57</span><span>2026 high 126.10</span></div>
@@ -2250,9 +2250,9 @@ p.i-label {
     </div>
     <div class="tile" data-live="wti">
       <div class="k">WTI January</div>
-      <div class="v">78.24</div>
-      <div class="d">08:00 ET intraday −4.60%, not an official settle</div>
-      <div class="s">Intraday 78.24; CNBC 78.24; Yahoo 81.91. Last official figure remains 81.91</div>
+      <div class="v">77.20</div>
+      <div class="d">Official settle −5.75%</div>
+      <div class="s">CNBC 77.01; Yahoo 77.01</div>
       <div class="range-wrap">
         <div class="range-bar"><div class="range-dot" style="left:70%;" title="83.08 vs 2026 high 119.48"></div></div>
         <div class="range-labels"><span>Wednesday 83.68</span><span>2026 high 119.48</span></div>
@@ -2260,9 +2260,9 @@ p.i-label {
     </div>
     <div class="tile" data-live="gold">
       <div class="k">Gold COMEX</div>
-      <div class="v">3,739.80</div>
-      <div class="d">08:00 ET intraday −1.63%, not an official settle</div>
-      <div class="s">Intraday 3,739.80; CNBC 3739.80; Yahoo 3745.80. Last official figure remains 3,745.80</div>
+      <div class="v">3,743.70</div>
+      <div class="d">Official settle −0.06%</div>
+      <div class="s">CNBC 3747.70; Yahoo 3747.80</div>
       <div class="range-wrap">
         <div class="range-bar"><div class="range-dot" style="left:65%;" title="3,639.60 vs January high 5,586.2"></div></div>
         <div class="range-labels"><span>Wednesday 3,535.80</span><span>January high 5,586.2</span></div>
@@ -2270,9 +2270,9 @@ p.i-label {
     </div>
     <div class="tile" data-live="silver">
       <div class="k">Silver COMEX</div>
-      <div class="v">44.005</div>
-      <div class="d">08:00 ET intraday −3.22%, not an official settle</div>
-      <div class="s">Intraday 44.005; CNBC 44.005; Yahoo 43.903. Last official figure remains 44.323</div>
+      <div class="v">43.682</div>
+      <div class="d">Official settle −1.45%</div>
+      <div class="s">CNBC 43.790; Yahoo 43.790</div>
       <div class="range-wrap">
         <div class="range-bar"><div class="range-dot" style="left:36%;" title="43.167 vs January high 121.30"></div></div>
         <div class="range-labels"><span>Wednesday 40.058</span><span>January high 121.30</span></div>
@@ -2283,7 +2283,7 @@ p.i-label {
   <div class="grid g3" style="margin-top:12px;">
     <div class="tile" data-live="dxy">
       <div class="k">US Dollar Index DXY</div>
-      <div class="v">105.22</div>
+      <div class="v">105.48</div>
       <div class="d">08:00 ET intraday ＋0.54%, not an official settle</div>
       <div class="s">Intraday 105.22; CNBC 105.223; Yahoo 105.16. Last official figure remains 105.67</div>
       <div class="range-wrap">
@@ -2293,9 +2293,9 @@ p.i-label {
     </div>
     <div class="tile" data-live="jpy">
       <div class="k">USD/JPY</div>
-      <div class="v">161.208</div>
-      <div class="d">08:00 ET intraday ＋0.29%, not an official settle</div>
-      <div class="s">Intraday 161.208; CNBC 161.200; Yahoo 161.208. Last official figure remains 161.094</div>
+      <div class="v">161.384</div>
+      <div class="d">FX-session close ＋0.18%</div>
+      <div class="s">CNBC 161.370; Yahoo 161.384</div>
       <div class="range-wrap">
         <div class="range-bar"><div class="range-dot" style="left:97%;" title="159.281 vs 2026 high 163.98"></div></div>
         <div class="range-labels"><span>Yahoo Friday 159.281</span><span>2026 high 163.98</span></div>
@@ -2303,9 +2303,9 @@ p.i-label {
     </div>
     <div class="tile" data-live="cnh">
       <div class="k">Offshore renminbi (USD/CNH)</div>
-      <div class="v">6.6836</div>
-      <div class="d">08:00 ET intraday ＋0.16%, not an official settle</div>
-      <div class="s">Intraday 6.6836; CNBC 6.6828; Yahoo 6.6836. Last official figure remains 6.6823</div>
+      <div class="v">6.6841</div>
+      <div class="d">FX-session close ＋0.03%</div>
+      <div class="s">CNBC 6.6848; Yahoo 6.6841</div>
       <div class="range-wrap">
         <div class="range-bar"><div class="range-dot" style="left:6%;" title="6.6542 vs 2026 high 7.00"></div></div>
         <div class="range-labels"><span>Yahoo previous 6.6587</span><span>2026 high 7.00 (CNBC 1/8)</span></div>
@@ -2798,7 +2798,6 @@ p.i-label {
 
   /* ===== Interactive 14-session VIX path ===== */
   var vixData = [
-    { d: "11/17", v: 25.46, note: "Tuesday · Back above 25" },
     { d: "11/18", v: 24.56, note: "Wednesday" },
     { d: "11/19", v: 28.44, note: "Thursday" },
     { d: "11/20", v: 35.89, note: "Friday · Intraday high 40.03" },
@@ -2812,6 +2811,7 @@ p.i-label {
     { d: "12/8", v: 21.83, note: "Tuesday" },
     { d: "12/9", v: 20.73, note: "Wednesday" },
     { d: "12/10", v: 26.23, note: "Thursday" },
+    { d: "12/11", v: 23.25, note: "Friday" },
   ];
 
 
@@ -2879,17 +2879,18 @@ p.i-label {
   /* ===== Sector rotation diverging bar chart ===== */
   var SEC_CHART_DATA = {
     "1D": [
-      { tk: "XLP", name: "Consumer Staples", v: -1.62 },
-      { tk: "XLC", name: "Comm. Services", v: -1.63 },
-      { tk: "XLE", name: "Energy", v: -1.64 },
-      { tk: "XLRE", name: "Real Estate", v: -1.88 },
-      { tk: "XLU", name: "Utilities", v: -1.92 },
-      { tk: "XLY", name: "Cons. Discretionary", v: -2.01 },
-      { tk: "XLV", name: "Health Care", v: -2.27 },
-      { tk: "XLF", name: "Financials", v: -2.72 },
-      { tk: "XLI", name: "Industrials", v: -3.63 },
-      { tk: "XLB", name: "Materials", v: -3.92 },
-      { tk: "XLK", name: "Technology", v: -4.15 }
+      { tk: "XLC", name: "Comm. Services", v: 1.32 },
+      { tk: "XLK", name: "Technology", v: 1.21 },
+      { tk: "XLY", name: "Cons. Discretionary", v: 0.8 },
+      { tk: "XLI", name: "Industrials", v: 0.66 },
+      { tk: "XLRE", name: "Real Estate", v: 0.46 },
+      { tk: "XLB", name: "Materials", v: 0.22 },
+      { tk: "XLV", name: "Health Care", v: -0.1 },
+      { tk: "XLF", name: "Financials", v: -0.66 },
+      { tk: "XLP", name: "Consumer Staples", v: -0.7 },
+      { tk: "XLU", name: "Utilities", v: -2.5 },
+      { tk: "XLE", name: "Energy", v: -4.81 }
+    
     
     
     ],
@@ -3048,9 +3049,9 @@ p.i-label {
   setupTabs('macro');
   setupTabs('history');
 
-  var IDX_PERIODS = {"1D": "<tr><td>1</td><td>S&amp;P 500</td><td class=\"num now\">7,046.57</td><td class=\"num\">7,258.07</td><td class=\"num down\">−211.50</td><td class=\"num down\">−2.91%</td><td>−9.88% (6 Oct 2026: 7,818.93)</td></tr><tr><td>2</td><td>Russell 2000</td><td class=\"num now\">2,653.03</td><td class=\"num\">2,734.86</td><td class=\"num down\">−81.83</td><td class=\"num down\">−2.99%</td><td>−13.54% (14 Aug 2026: 3,068.42)</td></tr><tr><td>3</td><td>Nasdaq Composite</td><td class=\"num now\">23,334.34</td><td class=\"num\">24,063.38</td><td class=\"num down\">−729.04</td><td class=\"num down\">−3.03%</td><td>−15.45% (6 Oct 2026: 27,599.79)</td></tr><tr><td>4</td><td>Dow</td><td class=\"num now\">49,148.59</td><td class=\"num\">50,735.17</td><td class=\"num down\">−1,586.58</td><td class=\"num down\">−3.13%</td><td>−9.57% (5 Aug 2026: 54,349.12)</td></tr><tr><td>5</td><td>Nasdaq-100 (NDX)</td><td class=\"num now\">25,980.12</td><td class=\"num\">26,852.44</td><td class=\"num down\">−872.32</td><td class=\"num down\">−3.25%</td><td>−16.80% (6 Oct 2026: 31,224.47)</td></tr><tr><td>6</td><td>PHLX Semiconductor (SOX)</td><td class=\"num now\">8,794.95</td><td class=\"num\">9,228.14</td><td class=\"num down\">−433.19</td><td class=\"num down\">−4.69%</td><td>−39.90% (22 Jun 2026: 14,634.72)</td></tr><tr class=\"pin\"><td>—</td><td>VIX (volatility index)</td><td class=\"num now\">26.23</td><td class=\"num\">20.73</td><td class=\"num up\">＋5.50</td><td class=\"num up\">＋26.53%</td><td>n/a (volatility index)</td></tr>", "5D": "<tr><td>1</td><td>Dow</td><td class=\"num now\">50,182.95</td><td class=\"num\">50,198.17</td><td class=\"num down\">−15.22</td><td class=\"num down\">−0.03%</td><td>−7.67%（2026-08-05：54,349.12）</td></tr><tr><td>2</td><td>Russell 2000</td><td class=\"num now\">2,704.06</td><td class=\"num\">2,714.31</td><td class=\"num down\">−10.25</td><td class=\"num down\">−0.38%</td><td>−11.87%（2026-08-14：3,068.42）</td></tr><tr><td>3</td><td>S&amp;P 500</td><td class=\"num now\">7,182.78</td><td class=\"num\">7,323.63</td><td class=\"num down\">−140.85</td><td class=\"num down\">−1.92%</td><td>−8.14%（2026-10-06：7,818.93）</td></tr><tr><td>4</td><td>Nasdaq Composite</td><td class=\"num now\">23,585.80</td><td class=\"num\">24,429.88</td><td class=\"num down\">−844.08</td><td class=\"num down\">−3.46%</td><td>−14.54%（2026-10-06：27,599.79）</td></tr><tr><td>5</td><td>Nasdaq-100 (NDX)</td><td class=\"num now\">26,046.90</td><td class=\"num\">27,116.26</td><td class=\"num down\">−1,069.36</td><td class=\"num down\">−3.94%</td><td>−16.58%（2026-10-06：31,224.47）</td></tr><tr><td>6</td><td>PHLX Semiconductor (SOX)</td><td class=\"num now\">8,774.86</td><td class=\"num\">9,652.80</td><td class=\"num down\">−877.94</td><td class=\"num down\">−9.10%</td><td>−40.04%（2026-06-22：14,634.72）</td></tr>", "1M": "<tr><td>1</td><td>Russell 2000</td><td class=\"num now\">2,704.06</td><td class=\"num\">2,775.90</td><td class=\"num down\">−71.84</td><td class=\"num down\">−2.59%</td><td>−11.87%（2026-08-14：3,068.42）</td></tr><tr><td>2</td><td>Dow</td><td class=\"num now\">50,182.95</td><td class=\"num\">52,215.16</td><td class=\"num down\">−2,032.21</td><td class=\"num down\">−3.89%</td><td>−7.67%（2026-08-05：54,349.12）</td></tr><tr><td>3</td><td>S&amp;P 500</td><td class=\"num now\">7,182.78</td><td class=\"num\">7,623.68</td><td class=\"num down\">−440.90</td><td class=\"num down\">−5.78%</td><td>−8.14%（2026-10-06：7,818.93）</td></tr><tr><td>4</td><td>Nasdaq Composite</td><td class=\"num now\">23,585.80</td><td class=\"num\">25,955.34</td><td class=\"num down\">−2,369.54</td><td class=\"num down\">−9.13%</td><td>−14.54%（2026-10-06：27,599.79）</td></tr><tr><td>5</td><td>Nasdaq-100 (NDX)</td><td class=\"num now\">26,046.90</td><td class=\"num\">28,957.53</td><td class=\"num down\">−2,910.63</td><td class=\"num down\">−10.05%</td><td>−16.58%（2026-10-06：31,224.47）</td></tr><tr><td>6</td><td>PHLX Semiconductor (SOX)</td><td class=\"num now\">8,774.86</td><td class=\"num\">10,779.46</td><td class=\"num down\">−2,004.60</td><td class=\"num down\">−18.60%</td><td>−40.04%（2026-06-22：14,634.72）</td></tr>", "3M": "<tr><td>1</td><td>Dow</td><td class=\"num now\">50,182.95</td><td class=\"num\">53,577.40</td><td class=\"num down\">−3,394.45</td><td class=\"num down\">−6.34%</td><td>−7.67%（2026-08-05：54,349.12）</td></tr><tr><td>2</td><td>S&amp;P 500</td><td class=\"num now\">7,182.78</td><td class=\"num\">7,677.28</td><td class=\"num down\">−494.50</td><td class=\"num down\">−6.44%</td><td>−8.14%（2026-10-06：7,818.93）</td></tr><tr><td>3</td><td>Nasdaq Composite</td><td class=\"num now\">23,585.80</td><td class=\"num\">26,151.30</td><td class=\"num down\">−2,565.50</td><td class=\"num down\">−9.81%</td><td>−14.54%（2026-10-06：27,599.79）</td></tr><tr><td>4</td><td>Russell 2000</td><td class=\"num now\">2,704.06</td><td class=\"num\">3,010.02</td><td class=\"num down\">−305.96</td><td class=\"num down\">−10.16%</td><td>−11.87%（2026-08-14：3,068.42）</td></tr><tr><td>5</td><td>Nasdaq-100 (NDX)</td><td class=\"num now\">26,046.90</td><td class=\"num\">29,209.23</td><td class=\"num down\">−3,162.33</td><td class=\"num down\">−10.83%</td><td>−16.58%（2026-10-06：31,224.47）</td></tr><tr><td>6</td><td>PHLX Semiconductor (SOX)</td><td class=\"num now\">8,774.86</td><td class=\"num\">11,588.04</td><td class=\"num down\">−2,813.18</td><td class=\"num down\">−24.28%</td><td>−40.04%（2026-06-22：14,634.72）</td></tr>", "6M": "<tr><td>1</td><td>Dow</td><td class=\"num now\">50,182.95</td><td class=\"num\">50,579.70</td><td class=\"num down\">−396.75</td><td class=\"num down\">−0.78%</td><td>−7.67%（2026-08-05：54,349.12）</td></tr><tr><td>2</td><td>S&amp;P 500</td><td class=\"num now\">7,182.78</td><td class=\"num\">7,473.47</td><td class=\"num down\">−290.69</td><td class=\"num down\">−3.89%</td><td>−8.14%（2026-10-06：7,818.93）</td></tr><tr><td>3</td><td>Russell 2000</td><td class=\"num now\">2,704.06</td><td class=\"num\">2,869.23</td><td class=\"num down\">−165.17</td><td class=\"num down\">−5.76%</td><td>−11.87%（2026-08-14：3,068.42）</td></tr><tr><td>4</td><td>Nasdaq Composite</td><td class=\"num now\">23,585.80</td><td class=\"num\">26,343.97</td><td class=\"num down\">−2,758.17</td><td class=\"num down\">−10.47%</td><td>−14.54%（2026-10-06：27,599.79）</td></tr><tr><td>5</td><td>Nasdaq-100 (NDX)</td><td class=\"num now\">26,046.90</td><td class=\"num\">29,481.64</td><td class=\"num down\">−3,434.74</td><td class=\"num down\">−11.65%</td><td>−16.58%（2026-10-06：31,224.47）</td></tr><tr><td>6</td><td>PHLX Semiconductor (SOX)</td><td class=\"num now\">8,774.86</td><td class=\"num\">12,202.54</td><td class=\"num down\">−3,427.68</td><td class=\"num down\">−28.09%</td><td>−40.04%（2026-06-22：14,634.72）</td></tr>", "YTD": "<tr><td>1</td><td>PHLX Semiconductor (SOX)</td><td class=\"num now\">8,774.86</td><td class=\"num\">7,083.13</td><td class=\"num up\">＋1,691.73</td><td class=\"num up\">＋23.88%</td><td>−40.04%（2026-06-22：14,634.72）</td></tr><tr><td>2</td><td>Russell 2000</td><td class=\"num now\">2,704.06</td><td class=\"num\">2,481.91</td><td class=\"num up\">＋222.15</td><td class=\"num up\">＋8.95%</td><td>−11.87%（2026-08-14：3,068.42）</td></tr><tr><td>3</td><td>S&amp;P 500</td><td class=\"num now\">7,182.78</td><td class=\"num\">6,845.50</td><td class=\"num up\">＋337.28</td><td class=\"num up\">＋4.93%</td><td>−8.14%（2026-10-06：7,818.93）</td></tr><tr><td>4</td><td>Dow</td><td class=\"num now\">50,182.95</td><td class=\"num\">48,063.29</td><td class=\"num up\">＋2,119.66</td><td class=\"num up\">＋4.41%</td><td>−7.67%（2026-08-05：54,349.12）</td></tr><tr><td>5</td><td>Nasdaq-100 (NDX)</td><td class=\"num now\">26,046.90</td><td class=\"num\">25,249.85</td><td class=\"num up\">＋797.05</td><td class=\"num up\">＋3.16%</td><td>−16.58%（2026-10-06：31,224.47）</td></tr><tr><td>6</td><td>Nasdaq Composite</td><td class=\"num now\">23,585.80</td><td class=\"num\">23,241.99</td><td class=\"num up\">＋343.81</td><td class=\"num up\">＋1.48%</td><td>−14.54%（2026-10-06：27,599.79）</td></tr>", "1Y": "<tr><td>1</td><td>PHLX Semiconductor (SOX)</td><td class=\"num now\">8,774.86</td><td class=\"num\">6,714.18</td><td class=\"num up\">＋2,060.68</td><td class=\"num up\">＋30.69%</td><td>−40.04%（2026-06-22：14,634.72）</td></tr><tr><td>2</td><td>Russell 2000</td><td class=\"num now\">2,704.06</td><td class=\"num\">2,465.98</td><td class=\"num up\">＋238.08</td><td class=\"num up\">＋9.65%</td><td>−11.87%（2026-08-14：3,068.42）</td></tr><tr><td>3</td><td>Dow</td><td class=\"num now\">50,182.95</td><td class=\"num\">47,112.45</td><td class=\"num up\">＋3,070.50</td><td class=\"num up\">＋6.52%</td><td>−7.67%（2026-08-05：54,349.12）</td></tr><tr><td>4</td><td>S&amp;P 500</td><td class=\"num now\">7,182.78</td><td class=\"num\">6,765.88</td><td class=\"num up\">＋416.90</td><td class=\"num up\">＋6.16%</td><td>−8.14%（2026-10-06：7,818.93）</td></tr><tr><td>5</td><td>Nasdaq-100 (NDX)</td><td class=\"num now\">26,046.90</td><td class=\"num\">25,018.36</td><td class=\"num up\">＋1,028.54</td><td class=\"num up\">＋4.11%</td><td>−16.58%（2026-10-06：31,224.47）</td></tr><tr><td>6</td><td>Nasdaq Composite</td><td class=\"num now\">23,585.80</td><td class=\"num\">23,025.59</td><td class=\"num up\">＋560.21</td><td class=\"num up\">＋2.43%</td><td>−14.54%（2026-10-06：27,599.79）</td></tr>", "5Y": "<tr><td>1</td><td>PHLX Semiconductor (SOX)</td><td class=\"num now\">8,774.86</td><td class=\"num\">3,870.01</td><td class=\"num up\">＋4,904.85</td><td class=\"num up\">＋126.74%</td><td>−40.04%（2026-06-22：14,634.72）</td></tr><tr><td>2</td><td>Nasdaq-100 (NDX)</td><td class=\"num now\">26,046.90</td><td class=\"num\">16,367.81</td><td class=\"num up\">＋9,679.09</td><td class=\"num up\">＋59.13%</td><td>−16.58%（2026-10-06：31,224.47）</td></tr><tr><td>3</td><td>S&amp;P 500</td><td class=\"num now\">7,182.78</td><td class=\"num\">4,701.46</td><td class=\"num up\">＋2,481.32</td><td class=\"num up\">＋52.78%</td><td>−8.14%（2026-10-06：7,818.93）</td></tr><tr><td>4</td><td>Nasdaq Composite</td><td class=\"num now\">23,585.80</td><td class=\"num\">15,845.23</td><td class=\"num up\">＋7,740.57</td><td class=\"num up\">＋48.85%</td><td>−14.54%（2026-10-06：27,599.79）</td></tr><tr><td>5</td><td>Dow</td><td class=\"num now\">50,182.95</td><td class=\"num\">35,804.38</td><td class=\"num up\">＋14,378.57</td><td class=\"num up\">＋40.16%</td><td>−7.67%（2026-08-05：54,349.12）</td></tr><tr><td>6</td><td>Russell 2000</td><td class=\"num now\">2,704.06</td><td class=\"num\">2,331.46</td><td class=\"num up\">＋372.60</td><td class=\"num up\">＋15.98%</td><td>−11.87%（2026-08-14：3,068.42）</td></tr>"};
-  var SEC_PERIODS = {"1D": "<tr><td>1</td><td>XLP</td><td>Consumer Staples</td><td class=\"num now\">89.91</td><td class=\"num\">91.39</td><td class=\"num down\">−1.48</td><td class=\"num down\">−1.62%</td></tr><tr><td>2</td><td>XLC</td><td>Communication Services</td><td class=\"num now\">109.53</td><td class=\"num\">111.34</td><td class=\"num down\">−1.81</td><td class=\"num down\">−1.63%</td></tr><tr><td>3</td><td>XLE</td><td>Energy</td><td class=\"num now\">61.79</td><td class=\"num\">62.82</td><td class=\"num down\">−1.03</td><td class=\"num down\">−1.64%</td></tr><tr><td>4</td><td>XLRE</td><td>Real Estate</td><td class=\"num now\">43.37</td><td class=\"num\">44.20</td><td class=\"num down\">−0.83</td><td class=\"num down\">−1.88%</td></tr><tr><td>5</td><td>XLU</td><td>Utilities</td><td class=\"num now\">42.88</td><td class=\"num\">43.72</td><td class=\"num down\">−0.84</td><td class=\"num down\">−1.92%</td></tr><tr><td>6</td><td>XLY</td><td>Consumer Discretionary</td><td class=\"num now\">114.36</td><td class=\"num\">116.71</td><td class=\"num down\">−2.35</td><td class=\"num down\">−2.01%</td></tr><tr><td>7</td><td>XLV</td><td>Health Care</td><td class=\"num now\">179.64</td><td class=\"num\">183.81</td><td class=\"num down\">−4.17</td><td class=\"num down\">−2.27%</td></tr><tr><td>8</td><td>XLF</td><td>Financials</td><td class=\"num now\">54.67</td><td class=\"num\">56.20</td><td class=\"num down\">−1.53</td><td class=\"num down\">−2.72%</td></tr><tr><td>9</td><td>XLI</td><td>Industrials</td><td class=\"num now\">162.46</td><td class=\"num\">168.58</td><td class=\"num down\">−6.12</td><td class=\"num down\">−3.63%</td></tr><tr><td>10</td><td>XLB</td><td>Materials</td><td class=\"num now\">49.75</td><td class=\"num\">51.78</td><td class=\"num down\">−2.03</td><td class=\"num down\">−3.92%</td></tr><tr><td>11</td><td>XLK</td><td>Technology</td><td class=\"num now\">154.20</td><td class=\"num\">160.87</td><td class=\"num down\">−6.67</td><td class=\"num down\">−4.15%</td></tr><tr class=\"pin\"><td>Bench</td><td>SPYM</td><td>S&amp;P 500 benchmark (SPDR Portfolio)</td><td class=\"num now\">82.46</td><td class=\"num\">85.29</td><td class=\"num down\">−2.83</td><td class=\"num down\">−3.32%</td></tr>", "5D": "<tr><td>1</td><td>XLB</td><td>Materials</td><td class=\"num now\">51.21</td><td class=\"num\">50.46</td><td class=\"num up\">＋0.75</td><td class=\"num up\">＋1.49%</td></tr><tr><td>2</td><td>XLV</td><td>Health Care</td><td class=\"num now\">183.68</td><td class=\"num\">181.17</td><td class=\"num up\">＋2.51</td><td class=\"num up\">＋1.39%</td></tr><tr><td>3</td><td>XLP</td><td>Consumer Staples</td><td class=\"num now\">92.30</td><td class=\"num\">91.18</td><td class=\"num up\">＋1.12</td><td class=\"num up\">＋1.23%</td></tr><tr><td>4</td><td>XLRE</td><td>Real Estate</td><td class=\"num now\">43.86</td><td class=\"num\">43.62</td><td class=\"num up\">＋0.24</td><td class=\"num up\">＋0.55%</td></tr><tr><td>5</td><td>XLF</td><td>Financials</td><td class=\"num now\">56.51</td><td class=\"num\">56.42</td><td class=\"num up\">＋0.09</td><td class=\"num up\">＋0.16%</td></tr><tr><td>6</td><td>XLU</td><td>Utilities</td><td class=\"num now\">43.61</td><td class=\"num\">43.55</td><td class=\"num up\">＋0.06</td><td class=\"num up\">＋0.14%</td></tr><tr><td>7</td><td>XLC</td><td>Communication Services</td><td class=\"num now\">105.38</td><td class=\"num\">105.58</td><td class=\"num down\">−0.20</td><td class=\"num down\">−0.19%</td></tr><tr><td>8</td><td>XLE</td><td>Energy</td><td class=\"num now\">60.90</td><td class=\"num\">61.29</td><td class=\"num down\">−0.39</td><td class=\"num down\">−0.64%</td></tr><tr><td>9</td><td>XLI</td><td>Industrials</td><td class=\"num now\">162.95</td><td class=\"num\">164.66</td><td class=\"num down\">−1.71</td><td class=\"num down\">−1.04%</td></tr><tr><td>10</td><td>XLY</td><td>Consumer Discretionary</td><td class=\"num now\">117.49</td><td class=\"num\">119.20</td><td class=\"num down\">−1.71</td><td class=\"num down\">−1.43%</td></tr><tr><td>11</td><td>XLK</td><td>Technology</td><td class=\"num now\">155.79</td><td class=\"num\">163.81</td><td class=\"num down\">−8.02</td><td class=\"num down\">−4.90%</td></tr>", "1M": "<tr><td>1</td><td>XLP</td><td>Consumer Staples</td><td class=\"num now\">92.30</td><td class=\"num\">88.26</td><td class=\"num up\">＋4.04</td><td class=\"num up\">＋4.58%</td></tr><tr><td>2</td><td>XLY</td><td>Consumer Discretionary</td><td class=\"num now\">117.49</td><td class=\"num\">113.10</td><td class=\"num up\">＋4.39</td><td class=\"num up\">＋3.88%</td></tr><tr><td>3</td><td>XLRE</td><td>Real Estate</td><td class=\"num now\">43.86</td><td class=\"num\">42.57</td><td class=\"num up\">＋1.29</td><td class=\"num up\">＋3.03%</td></tr><tr><td>4</td><td>XLU</td><td>Utilities</td><td class=\"num now\">43.61</td><td class=\"num\">42.56</td><td class=\"num up\">＋1.05</td><td class=\"num up\">＋2.47%</td></tr><tr><td>5</td><td>XLV</td><td>Health Care</td><td class=\"num now\">183.68</td><td class=\"num\">179.28</td><td class=\"num up\">＋4.40</td><td class=\"num up\">＋2.45%</td></tr><tr><td>6</td><td>XLF</td><td>Financials</td><td class=\"num now\">56.51</td><td class=\"num\">55.90</td><td class=\"num up\">＋0.61</td><td class=\"num up\">＋1.09%</td></tr><tr><td>7</td><td>XLC</td><td>Communication Services</td><td class=\"num now\">105.38</td><td class=\"num\">105.51</td><td class=\"num down\">−0.13</td><td class=\"num down\">−0.12%</td></tr><tr><td>8</td><td>XLB</td><td>Materials</td><td class=\"num now\">51.21</td><td class=\"num\">51.31</td><td class=\"num down\">−0.10</td><td class=\"num down\">−0.19%</td></tr><tr><td>9</td><td>XLI</td><td>Industrials</td><td class=\"num now\">162.95</td><td class=\"num\">164.62</td><td class=\"num down\">−1.67</td><td class=\"num down\">−1.01%</td></tr><tr><td>10</td><td>XLE</td><td>Energy</td><td class=\"num now\">60.90</td><td class=\"num\">69.33</td><td class=\"num down\">−8.43</td><td class=\"num down\">−12.16%</td></tr><tr><td>11</td><td>XLK</td><td>Technology</td><td class=\"num now\">155.79</td><td class=\"num\">183.23</td><td class=\"num down\">−27.44</td><td class=\"num down\">−14.98%</td></tr>", "3M": "<tr><td>1</td><td>XLP</td><td>Consumer Staples</td><td class=\"num now\">92.30</td><td class=\"num\">86.52</td><td class=\"num up\">＋5.78</td><td class=\"num up\">＋6.68%</td></tr><tr><td>2</td><td>XLV</td><td>Health Care</td><td class=\"num now\">183.68</td><td class=\"num\">175.29</td><td class=\"num up\">＋8.39</td><td class=\"num up\">＋4.79%</td></tr><tr><td>3</td><td>XLU</td><td>Utilities</td><td class=\"num now\">43.61</td><td class=\"num\">43.31</td><td class=\"num up\">＋0.30</td><td class=\"num up\">＋0.69%</td></tr><tr><td>4</td><td>XLY</td><td>Consumer Discretionary</td><td class=\"num now\">117.49</td><td class=\"num\">117.95</td><td class=\"num down\">−0.46</td><td class=\"num down\">−0.39%</td></tr><tr><td>5</td><td>XLE</td><td>Energy</td><td class=\"num now\">60.90</td><td class=\"num\">62.06</td><td class=\"num down\">−1.16</td><td class=\"num down\">−1.87%</td></tr><tr><td>6</td><td>XLF</td><td>Financials</td><td class=\"num now\">56.51</td><td class=\"num\">58.31</td><td class=\"num down\">−1.80</td><td class=\"num down\">−3.09%</td></tr><tr><td>7</td><td>XLRE</td><td>Real Estate</td><td class=\"num now\">43.86</td><td class=\"num\">45.36</td><td class=\"num down\">−1.50</td><td class=\"num down\">−3.31%</td></tr><tr><td>8</td><td>XLB</td><td>Materials</td><td class=\"num now\">51.21</td><td class=\"num\">53.58</td><td class=\"num down\">−2.37</td><td class=\"num down\">−4.42%</td></tr><tr><td>9</td><td>XLC</td><td>Communication Services</td><td class=\"num now\">105.38</td><td class=\"num\">113.18</td><td class=\"num down\">−7.80</td><td class=\"num down\">−6.89%</td></tr><tr><td>10</td><td>XLI</td><td>Industrials</td><td class=\"num now\">162.95</td><td class=\"num\">178.40</td><td class=\"num down\">−15.45</td><td class=\"num down\">−8.66%</td></tr><tr><td>11</td><td>XLK</td><td>Technology</td><td class=\"num now\">155.79</td><td class=\"num\">181.74</td><td class=\"num down\">−25.95</td><td class=\"num down\">−14.28%</td></tr>", "6M": "<tr><td>1</td><td>XLV</td><td>Health Care</td><td class=\"num now\">183.68</td><td class=\"num\">149.89</td><td class=\"num up\">＋33.79</td><td class=\"num up\">＋22.54%</td></tr><tr><td>2</td><td>XLP</td><td>Consumer Staples</td><td class=\"num now\">92.30</td><td class=\"num\">84.80</td><td class=\"num up\">＋7.50</td><td class=\"num up\">＋8.84%</td></tr><tr><td>3</td><td>XLF</td><td>Financials</td><td class=\"num now\">56.51</td><td class=\"num\">51.94</td><td class=\"num up\">＋4.57</td><td class=\"num up\">＋8.80%</td></tr><tr><td>4</td><td>XLE</td><td>Energy</td><td class=\"num now\">60.90</td><td class=\"num\">59.49</td><td class=\"num up\">＋1.41</td><td class=\"num up\">＋2.37%</td></tr><tr><td>5</td><td>XLB</td><td>Materials</td><td class=\"num now\">51.21</td><td class=\"num\">50.29</td><td class=\"num up\">＋0.92</td><td class=\"num up\">＋1.83%</td></tr><tr><td>6</td><td>XLY</td><td>Consumer Discretionary</td><td class=\"num now\">117.49</td><td class=\"num\">119.18</td><td class=\"num down\">−1.69</td><td class=\"num down\">−1.42%</td></tr><tr><td>7</td><td>XLRE</td><td>Real Estate</td><td class=\"num now\">43.86</td><td class=\"num\">44.56</td><td class=\"num down\">−0.70</td><td class=\"num down\">−1.57%</td></tr><tr><td>8</td><td>XLU</td><td>Utilities</td><td class=\"num now\">43.61</td><td class=\"num\">45.35</td><td class=\"num down\">−1.74</td><td class=\"num down\">−3.84%</td></tr><tr><td>9</td><td>XLI</td><td>Industrials</td><td class=\"num now\">162.95</td><td class=\"num\">171.77</td><td class=\"num down\">−8.82</td><td class=\"num down\">−5.13%</td></tr><tr><td>10</td><td>XLC</td><td>Communication Services</td><td class=\"num now\">105.38</td><td class=\"num\">115.46</td><td class=\"num down\">−10.08</td><td class=\"num down\">−8.73%</td></tr><tr><td>11</td><td>XLK</td><td>Technology</td><td class=\"num now\">155.79</td><td class=\"num\">180.39</td><td class=\"num down\">−24.60</td><td class=\"num down\">−13.64%</td></tr>", "YTD": "<tr><td>1</td><td>XLE</td><td>Energy</td><td class=\"num now\">60.90</td><td class=\"num\">44.71</td><td class=\"num up\">＋16.19</td><td class=\"num up\">＋36.21%</td></tr><tr><td>2</td><td>XLP</td><td>Consumer Staples</td><td class=\"num now\">92.30</td><td class=\"num\">77.68</td><td class=\"num up\">＋14.62</td><td class=\"num up\">＋18.82%</td></tr><tr><td>3</td><td>XLV</td><td>Health Care</td><td class=\"num now\">183.68</td><td class=\"num\">154.80</td><td class=\"num up\">＋28.88</td><td class=\"num up\">＋18.66%</td></tr><tr><td>4</td><td>XLB</td><td>Materials</td><td class=\"num now\">51.21</td><td class=\"num\">45.35</td><td class=\"num up\">＋5.86</td><td class=\"num up\">＋12.92%</td></tr><tr><td>5</td><td>XLRE</td><td>Real Estate</td><td class=\"num now\">43.86</td><td class=\"num\">40.35</td><td class=\"num up\">＋3.51</td><td class=\"num up\">＋8.70%</td></tr><tr><td>6</td><td>XLK</td><td>Technology</td><td class=\"num now\">155.79</td><td class=\"num\">143.97</td><td class=\"num up\">＋11.82</td><td class=\"num up\">＋8.21%</td></tr><tr><td>7</td><td>XLI</td><td>Industrials</td><td class=\"num now\">162.95</td><td class=\"num\">155.12</td><td class=\"num up\">＋7.83</td><td class=\"num up\">＋5.05%</td></tr><tr><td>8</td><td>XLF</td><td>Financials</td><td class=\"num now\">56.51</td><td class=\"num\">54.77</td><td class=\"num up\">＋1.74</td><td class=\"num up\">＋3.18%</td></tr><tr><td>9</td><td>XLU</td><td>Utilities</td><td class=\"num now\">43.61</td><td class=\"num\">42.69</td><td class=\"num up\">＋0.92</td><td class=\"num up\">＋2.16%</td></tr><tr><td>10</td><td>XLY</td><td>Consumer Discretionary</td><td class=\"num now\">117.49</td><td class=\"num\">119.41</td><td class=\"num down\">−1.92</td><td class=\"num down\">−1.61%</td></tr><tr><td>11</td><td>XLC</td><td>Communication Services</td><td class=\"num now\">105.38</td><td class=\"num\">117.72</td><td class=\"num down\">−12.34</td><td class=\"num down\">−10.48%</td></tr>", "1Y": "<tr><td>1</td><td>XLE</td><td>Energy</td><td class=\"num now\">60.90</td><td class=\"num\">44.31</td><td class=\"num up\">＋16.59</td><td class=\"num up\">＋37.44%</td></tr><tr><td>2</td><td>XLP</td><td>Consumer Staples</td><td class=\"num now\">92.30</td><td class=\"num\">78.06</td><td class=\"num up\">＋14.24</td><td class=\"num up\">＋18.24%</td></tr><tr><td>3</td><td>XLB</td><td>Materials</td><td class=\"num now\">51.21</td><td class=\"num\">43.90</td><td class=\"num up\">＋7.31</td><td class=\"num up\">＋16.65%</td></tr><tr><td>4</td><td>XLV</td><td>Health Care</td><td class=\"num now\">183.68</td><td class=\"num\">158.77</td><td class=\"num up\">＋24.91</td><td class=\"num up\">＋15.69%</td></tr><tr><td>5</td><td>XLK</td><td>Technology</td><td class=\"num now\">155.79</td><td class=\"num\">140.23</td><td class=\"num up\">＋15.56</td><td class=\"num up\">＋11.10%</td></tr><tr><td>6</td><td>XLF</td><td>Financials</td><td class=\"num now\">56.51</td><td class=\"num\">52.54</td><td class=\"num up\">＋3.97</td><td class=\"num up\">＋7.56%</td></tr><tr><td>7</td><td>XLI</td><td>Industrials</td><td class=\"num now\">162.95</td><td class=\"num\">151.92</td><td class=\"num up\">＋11.03</td><td class=\"num up\">＋7.26%</td></tr><tr><td>8</td><td>XLRE</td><td>Real Estate</td><td class=\"num now\">43.86</td><td class=\"num\">41.29</td><td class=\"num up\">＋2.57</td><td class=\"num up\">＋6.22%</td></tr><tr><td>9</td><td>XLY</td><td>Consumer Discretionary</td><td class=\"num now\">117.49</td><td class=\"num\">116.70</td><td class=\"num up\">＋0.79</td><td class=\"num up\">＋0.68%</td></tr><tr><td>10</td><td>XLU</td><td>Utilities</td><td class=\"num now\">43.61</td><td class=\"num\">44.40</td><td class=\"num down\">−0.79</td><td class=\"num down\">−1.78%</td></tr><tr><td>11</td><td>XLC</td><td>Communication Services</td><td class=\"num now\">105.38</td><td class=\"num\">114.30</td><td class=\"num down\">−8.92</td><td class=\"num down\">−7.80%</td></tr>", "5Y": "<tr><td>1</td><td>XLE</td><td>Energy</td><td class=\"num now\">60.90</td><td class=\"num\">28.95</td><td class=\"num up\">＋31.95</td><td class=\"num up\">＋110.36%</td></tr><tr><td>2</td><td>XLK</td><td>Technology</td><td class=\"num now\">155.79</td><td class=\"num\">85.12</td><td class=\"num up\">＋70.67</td><td class=\"num up\">＋83.02%</td></tr><tr><td>3</td><td>XLI</td><td>Industrials</td><td class=\"num now\">162.95</td><td class=\"num\">106.08</td><td class=\"num up\">＋56.87</td><td class=\"num up\">＋53.61%</td></tr><tr><td>4</td><td>XLF</td><td>Financials</td><td class=\"num now\">56.51</td><td class=\"num\">40.10</td><td class=\"num up\">＋16.41</td><td class=\"num up\">＋40.92%</td></tr><tr><td>5</td><td>XLV</td><td>Health Care</td><td class=\"num now\">183.68</td><td class=\"num\">132.46</td><td class=\"num up\">＋51.22</td><td class=\"num up\">＋38.67%</td></tr><tr><td>6</td><td>XLC</td><td>Communication Services</td><td class=\"num now\">105.38</td><td class=\"num\">78.62</td><td class=\"num up\">＋26.76</td><td class=\"num up\">＋34.04%</td></tr><tr><td>7</td><td>XLU</td><td>Utilities</td><td class=\"num now\">43.61</td><td class=\"num\">33.91</td><td class=\"num up\">＋9.70</td><td class=\"num up\">＋28.61%</td></tr><tr><td>8</td><td>XLP</td><td>Consumer Staples</td><td class=\"num now\">92.30</td><td class=\"num\">72.88</td><td class=\"num up\">＋19.42</td><td class=\"num up\">＋26.65%</td></tr><tr><td>9</td><td>XLB</td><td>Materials</td><td class=\"num now\">51.21</td><td class=\"num\">43.96</td><td class=\"num up\">＋7.25</td><td class=\"num up\">＋16.49%</td></tr><tr><td>10</td><td>XLY</td><td>Consumer Discretionary</td><td class=\"num now\">117.49</td><td class=\"num\">104.89</td><td class=\"num up\">＋12.60</td><td class=\"num up\">＋12.01%</td></tr><tr><td>11</td><td>XLRE</td><td>Real Estate</td><td class=\"num now\">43.86</td><td class=\"num\">49.13</td><td class=\"num down\">−5.27</td><td class=\"num down\">−10.73%</td></tr>"};
-  var PERIOD_CHIPS = {"1D": "Prior close → 10 December close", "5D": "From 19 November close → 27 November early close", "1M": "From 27 October close → 27 November early close", "3M": "From 27 August close → 27 November early close", "6M": "From 27 May close → 27 November early close", "YTD": "From the 31 December 2025 close → 27 November early close", "1Y": "From the 26 November 2025 close → 27 November 2026 early close (27 November 2025 was Thanksgiving, market closed)", "5Y": "From the 26 November 2021 close → 27 November 2026 early close"};
+  var IDX_PERIODS = {"1D": "<tr><td>1</td><td>PHLX Semiconductor (SOX)</td><td class=\"num now\">9,167.84</td><td class=\"num\">8,794.95</td><td class=\"num up\">＋372.89</td><td class=\"num up\">＋4.24%</td><td>−37.36% (22 Jun 2026: 14,634.72)</td></tr><tr><td>2</td><td>Nasdaq-100 (NDX)</td><td class=\"num now\">26,312.85</td><td class=\"num\">25,980.12</td><td class=\"num up\">＋332.73</td><td class=\"num up\">＋1.28%</td><td>−15.73% (6 Oct 2026: 31,224.47)</td></tr><tr><td>3</td><td>Nasdaq Composite</td><td class=\"num now\">23,587.96</td><td class=\"num\">23,334.34</td><td class=\"num up\">＋253.62</td><td class=\"num up\">＋1.09%</td><td>−14.54% (6 Oct 2026: 27,599.79)</td></tr><tr><td>4</td><td>S&amp;P 500</td><td class=\"num now\">7,066.17</td><td class=\"num\">7,046.57</td><td class=\"num up\">＋19.60</td><td class=\"num up\">＋0.28%</td><td>−9.63% (6 Oct 2026: 7,818.93)</td></tr><tr><td>5</td><td>Russell 2000</td><td class=\"num now\">2,646.16</td><td class=\"num\">2,653.03</td><td class=\"num down\">−6.87</td><td class=\"num down\">−0.26%</td><td>−13.76% (14 Aug 2026: 3,068.42)</td></tr><tr><td>6</td><td>Dow</td><td class=\"num now\">48,993.88</td><td class=\"num\">49,148.59</td><td class=\"num down\">−154.71</td><td class=\"num down\">−0.31%</td><td>−9.85% (5 Aug 2026: 54,349.12)</td></tr><tr class=\"pin\"><td>—</td><td>VIX (volatility index)</td><td class=\"num now\">23.25</td><td class=\"num\">26.23</td><td class=\"num down\">−2.98</td><td class=\"num down\">−11.36%</td><td>n/a (volatility index)</td></tr>", "5D": "<tr><td>1</td><td>Dow</td><td class=\"num now\">50,182.95</td><td class=\"num\">50,198.17</td><td class=\"num down\">−15.22</td><td class=\"num down\">−0.03%</td><td>−7.67%（2026-08-05：54,349.12）</td></tr><tr><td>2</td><td>Russell 2000</td><td class=\"num now\">2,704.06</td><td class=\"num\">2,714.31</td><td class=\"num down\">−10.25</td><td class=\"num down\">−0.38%</td><td>−11.87%（2026-08-14：3,068.42）</td></tr><tr><td>3</td><td>S&amp;P 500</td><td class=\"num now\">7,182.78</td><td class=\"num\">7,323.63</td><td class=\"num down\">−140.85</td><td class=\"num down\">−1.92%</td><td>−8.14%（2026-10-06：7,818.93）</td></tr><tr><td>4</td><td>Nasdaq Composite</td><td class=\"num now\">23,585.80</td><td class=\"num\">24,429.88</td><td class=\"num down\">−844.08</td><td class=\"num down\">−3.46%</td><td>−14.54%（2026-10-06：27,599.79）</td></tr><tr><td>5</td><td>Nasdaq-100 (NDX)</td><td class=\"num now\">26,046.90</td><td class=\"num\">27,116.26</td><td class=\"num down\">−1,069.36</td><td class=\"num down\">−3.94%</td><td>−16.58%（2026-10-06：31,224.47）</td></tr><tr><td>6</td><td>PHLX Semiconductor (SOX)</td><td class=\"num now\">8,774.86</td><td class=\"num\">9,652.80</td><td class=\"num down\">−877.94</td><td class=\"num down\">−9.10%</td><td>−40.04%（2026-06-22：14,634.72）</td></tr>", "1M": "<tr><td>1</td><td>Russell 2000</td><td class=\"num now\">2,704.06</td><td class=\"num\">2,775.90</td><td class=\"num down\">−71.84</td><td class=\"num down\">−2.59%</td><td>−11.87%（2026-08-14：3,068.42）</td></tr><tr><td>2</td><td>Dow</td><td class=\"num now\">50,182.95</td><td class=\"num\">52,215.16</td><td class=\"num down\">−2,032.21</td><td class=\"num down\">−3.89%</td><td>−7.67%（2026-08-05：54,349.12）</td></tr><tr><td>3</td><td>S&amp;P 500</td><td class=\"num now\">7,182.78</td><td class=\"num\">7,623.68</td><td class=\"num down\">−440.90</td><td class=\"num down\">−5.78%</td><td>−8.14%（2026-10-06：7,818.93）</td></tr><tr><td>4</td><td>Nasdaq Composite</td><td class=\"num now\">23,585.80</td><td class=\"num\">25,955.34</td><td class=\"num down\">−2,369.54</td><td class=\"num down\">−9.13%</td><td>−14.54%（2026-10-06：27,599.79）</td></tr><tr><td>5</td><td>Nasdaq-100 (NDX)</td><td class=\"num now\">26,046.90</td><td class=\"num\">28,957.53</td><td class=\"num down\">−2,910.63</td><td class=\"num down\">−10.05%</td><td>−16.58%（2026-10-06：31,224.47）</td></tr><tr><td>6</td><td>PHLX Semiconductor (SOX)</td><td class=\"num now\">8,774.86</td><td class=\"num\">10,779.46</td><td class=\"num down\">−2,004.60</td><td class=\"num down\">−18.60%</td><td>−40.04%（2026-06-22：14,634.72）</td></tr>", "3M": "<tr><td>1</td><td>Dow</td><td class=\"num now\">50,182.95</td><td class=\"num\">53,577.40</td><td class=\"num down\">−3,394.45</td><td class=\"num down\">−6.34%</td><td>−7.67%（2026-08-05：54,349.12）</td></tr><tr><td>2</td><td>S&amp;P 500</td><td class=\"num now\">7,182.78</td><td class=\"num\">7,677.28</td><td class=\"num down\">−494.50</td><td class=\"num down\">−6.44%</td><td>−8.14%（2026-10-06：7,818.93）</td></tr><tr><td>3</td><td>Nasdaq Composite</td><td class=\"num now\">23,585.80</td><td class=\"num\">26,151.30</td><td class=\"num down\">−2,565.50</td><td class=\"num down\">−9.81%</td><td>−14.54%（2026-10-06：27,599.79）</td></tr><tr><td>4</td><td>Russell 2000</td><td class=\"num now\">2,704.06</td><td class=\"num\">3,010.02</td><td class=\"num down\">−305.96</td><td class=\"num down\">−10.16%</td><td>−11.87%（2026-08-14：3,068.42）</td></tr><tr><td>5</td><td>Nasdaq-100 (NDX)</td><td class=\"num now\">26,046.90</td><td class=\"num\">29,209.23</td><td class=\"num down\">−3,162.33</td><td class=\"num down\">−10.83%</td><td>−16.58%（2026-10-06：31,224.47）</td></tr><tr><td>6</td><td>PHLX Semiconductor (SOX)</td><td class=\"num now\">8,774.86</td><td class=\"num\">11,588.04</td><td class=\"num down\">−2,813.18</td><td class=\"num down\">−24.28%</td><td>−40.04%（2026-06-22：14,634.72）</td></tr>", "6M": "<tr><td>1</td><td>Dow</td><td class=\"num now\">50,182.95</td><td class=\"num\">50,579.70</td><td class=\"num down\">−396.75</td><td class=\"num down\">−0.78%</td><td>−7.67%（2026-08-05：54,349.12）</td></tr><tr><td>2</td><td>S&amp;P 500</td><td class=\"num now\">7,182.78</td><td class=\"num\">7,473.47</td><td class=\"num down\">−290.69</td><td class=\"num down\">−3.89%</td><td>−8.14%（2026-10-06：7,818.93）</td></tr><tr><td>3</td><td>Russell 2000</td><td class=\"num now\">2,704.06</td><td class=\"num\">2,869.23</td><td class=\"num down\">−165.17</td><td class=\"num down\">−5.76%</td><td>−11.87%（2026-08-14：3,068.42）</td></tr><tr><td>4</td><td>Nasdaq Composite</td><td class=\"num now\">23,585.80</td><td class=\"num\">26,343.97</td><td class=\"num down\">−2,758.17</td><td class=\"num down\">−10.47%</td><td>−14.54%（2026-10-06：27,599.79）</td></tr><tr><td>5</td><td>Nasdaq-100 (NDX)</td><td class=\"num now\">26,046.90</td><td class=\"num\">29,481.64</td><td class=\"num down\">−3,434.74</td><td class=\"num down\">−11.65%</td><td>−16.58%（2026-10-06：31,224.47）</td></tr><tr><td>6</td><td>PHLX Semiconductor (SOX)</td><td class=\"num now\">8,774.86</td><td class=\"num\">12,202.54</td><td class=\"num down\">−3,427.68</td><td class=\"num down\">−28.09%</td><td>−40.04%（2026-06-22：14,634.72）</td></tr>", "YTD": "<tr><td>1</td><td>PHLX Semiconductor (SOX)</td><td class=\"num now\">8,774.86</td><td class=\"num\">7,083.13</td><td class=\"num up\">＋1,691.73</td><td class=\"num up\">＋23.88%</td><td>−40.04%（2026-06-22：14,634.72）</td></tr><tr><td>2</td><td>Russell 2000</td><td class=\"num now\">2,704.06</td><td class=\"num\">2,481.91</td><td class=\"num up\">＋222.15</td><td class=\"num up\">＋8.95%</td><td>−11.87%（2026-08-14：3,068.42）</td></tr><tr><td>3</td><td>S&amp;P 500</td><td class=\"num now\">7,182.78</td><td class=\"num\">6,845.50</td><td class=\"num up\">＋337.28</td><td class=\"num up\">＋4.93%</td><td>−8.14%（2026-10-06：7,818.93）</td></tr><tr><td>4</td><td>Dow</td><td class=\"num now\">50,182.95</td><td class=\"num\">48,063.29</td><td class=\"num up\">＋2,119.66</td><td class=\"num up\">＋4.41%</td><td>−7.67%（2026-08-05：54,349.12）</td></tr><tr><td>5</td><td>Nasdaq-100 (NDX)</td><td class=\"num now\">26,046.90</td><td class=\"num\">25,249.85</td><td class=\"num up\">＋797.05</td><td class=\"num up\">＋3.16%</td><td>−16.58%（2026-10-06：31,224.47）</td></tr><tr><td>6</td><td>Nasdaq Composite</td><td class=\"num now\">23,585.80</td><td class=\"num\">23,241.99</td><td class=\"num up\">＋343.81</td><td class=\"num up\">＋1.48%</td><td>−14.54%（2026-10-06：27,599.79）</td></tr>", "1Y": "<tr><td>1</td><td>PHLX Semiconductor (SOX)</td><td class=\"num now\">8,774.86</td><td class=\"num\">6,714.18</td><td class=\"num up\">＋2,060.68</td><td class=\"num up\">＋30.69%</td><td>−40.04%（2026-06-22：14,634.72）</td></tr><tr><td>2</td><td>Russell 2000</td><td class=\"num now\">2,704.06</td><td class=\"num\">2,465.98</td><td class=\"num up\">＋238.08</td><td class=\"num up\">＋9.65%</td><td>−11.87%（2026-08-14：3,068.42）</td></tr><tr><td>3</td><td>Dow</td><td class=\"num now\">50,182.95</td><td class=\"num\">47,112.45</td><td class=\"num up\">＋3,070.50</td><td class=\"num up\">＋6.52%</td><td>−7.67%（2026-08-05：54,349.12）</td></tr><tr><td>4</td><td>S&amp;P 500</td><td class=\"num now\">7,182.78</td><td class=\"num\">6,765.88</td><td class=\"num up\">＋416.90</td><td class=\"num up\">＋6.16%</td><td>−8.14%（2026-10-06：7,818.93）</td></tr><tr><td>5</td><td>Nasdaq-100 (NDX)</td><td class=\"num now\">26,046.90</td><td class=\"num\">25,018.36</td><td class=\"num up\">＋1,028.54</td><td class=\"num up\">＋4.11%</td><td>−16.58%（2026-10-06：31,224.47）</td></tr><tr><td>6</td><td>Nasdaq Composite</td><td class=\"num now\">23,585.80</td><td class=\"num\">23,025.59</td><td class=\"num up\">＋560.21</td><td class=\"num up\">＋2.43%</td><td>−14.54%（2026-10-06：27,599.79）</td></tr>", "5Y": "<tr><td>1</td><td>PHLX Semiconductor (SOX)</td><td class=\"num now\">8,774.86</td><td class=\"num\">3,870.01</td><td class=\"num up\">＋4,904.85</td><td class=\"num up\">＋126.74%</td><td>−40.04%（2026-06-22：14,634.72）</td></tr><tr><td>2</td><td>Nasdaq-100 (NDX)</td><td class=\"num now\">26,046.90</td><td class=\"num\">16,367.81</td><td class=\"num up\">＋9,679.09</td><td class=\"num up\">＋59.13%</td><td>−16.58%（2026-10-06：31,224.47）</td></tr><tr><td>3</td><td>S&amp;P 500</td><td class=\"num now\">7,182.78</td><td class=\"num\">4,701.46</td><td class=\"num up\">＋2,481.32</td><td class=\"num up\">＋52.78%</td><td>−8.14%（2026-10-06：7,818.93）</td></tr><tr><td>4</td><td>Nasdaq Composite</td><td class=\"num now\">23,585.80</td><td class=\"num\">15,845.23</td><td class=\"num up\">＋7,740.57</td><td class=\"num up\">＋48.85%</td><td>−14.54%（2026-10-06：27,599.79）</td></tr><tr><td>5</td><td>Dow</td><td class=\"num now\">50,182.95</td><td class=\"num\">35,804.38</td><td class=\"num up\">＋14,378.57</td><td class=\"num up\">＋40.16%</td><td>−7.67%（2026-08-05：54,349.12）</td></tr><tr><td>6</td><td>Russell 2000</td><td class=\"num now\">2,704.06</td><td class=\"num\">2,331.46</td><td class=\"num up\">＋372.60</td><td class=\"num up\">＋15.98%</td><td>−11.87%（2026-08-14：3,068.42）</td></tr>"};
+  var SEC_PERIODS = {"1D": "<tr><td>1</td><td>XLC</td><td>Communication Services</td><td class=\"num now\">110.98</td><td class=\"num\">109.53</td><td class=\"num up\">＋1.45</td><td class=\"num up\">＋1.32%</td></tr><tr><td>2</td><td>XLK</td><td>Technology</td><td class=\"num now\">156.07</td><td class=\"num\">154.20</td><td class=\"num up\">＋1.87</td><td class=\"num up\">＋1.21%</td></tr><tr><td>3</td><td>XLY</td><td>Consumer Discretionary</td><td class=\"num now\">115.27</td><td class=\"num\">114.36</td><td class=\"num up\">＋0.91</td><td class=\"num up\">＋0.80%</td></tr><tr><td>4</td><td>XLI</td><td>Industrials</td><td class=\"num now\">163.53</td><td class=\"num\">162.46</td><td class=\"num up\">＋1.07</td><td class=\"num up\">＋0.66%</td></tr><tr><td>5</td><td>XLRE</td><td>Real Estate</td><td class=\"num now\">43.57</td><td class=\"num\">43.37</td><td class=\"num up\">＋0.20</td><td class=\"num up\">＋0.46%</td></tr><tr><td>6</td><td>XLB</td><td>Materials</td><td class=\"num now\">49.86</td><td class=\"num\">49.75</td><td class=\"num up\">＋0.11</td><td class=\"num up\">＋0.22%</td></tr><tr><td>7</td><td>XLV</td><td>Health Care</td><td class=\"num now\">179.46</td><td class=\"num\">179.64</td><td class=\"num down\">−0.18</td><td class=\"num down\">−0.10%</td></tr><tr><td>8</td><td>XLF</td><td>Financials</td><td class=\"num now\">54.31</td><td class=\"num\">54.67</td><td class=\"num down\">−0.36</td><td class=\"num down\">−0.66%</td></tr><tr><td>9</td><td>XLP</td><td>Consumer Staples</td><td class=\"num now\">89.28</td><td class=\"num\">89.91</td><td class=\"num down\">−0.63</td><td class=\"num down\">−0.70%</td></tr><tr><td>10</td><td>XLU</td><td>Utilities</td><td class=\"num now\">41.81</td><td class=\"num\">42.88</td><td class=\"num down\">−1.07</td><td class=\"num down\">−2.50%</td></tr><tr><td>11</td><td>XLE</td><td>Energy</td><td class=\"num now\">58.82</td><td class=\"num\">61.79</td><td class=\"num down\">−2.97</td><td class=\"num down\">−4.81%</td></tr><tr class=\"pin\"><td>Bench</td><td>SPYM</td><td>S&amp;P 500 benchmark (SPDR Portfolio)</td><td class=\"num now\">82.69</td><td class=\"num\">82.46</td><td class=\"num up\">＋0.23</td><td class=\"num up\">＋0.28%</td></tr>", "5D": "<tr><td>1</td><td>XLB</td><td>Materials</td><td class=\"num now\">51.21</td><td class=\"num\">50.46</td><td class=\"num up\">＋0.75</td><td class=\"num up\">＋1.49%</td></tr><tr><td>2</td><td>XLV</td><td>Health Care</td><td class=\"num now\">183.68</td><td class=\"num\">181.17</td><td class=\"num up\">＋2.51</td><td class=\"num up\">＋1.39%</td></tr><tr><td>3</td><td>XLP</td><td>Consumer Staples</td><td class=\"num now\">92.30</td><td class=\"num\">91.18</td><td class=\"num up\">＋1.12</td><td class=\"num up\">＋1.23%</td></tr><tr><td>4</td><td>XLRE</td><td>Real Estate</td><td class=\"num now\">43.86</td><td class=\"num\">43.62</td><td class=\"num up\">＋0.24</td><td class=\"num up\">＋0.55%</td></tr><tr><td>5</td><td>XLF</td><td>Financials</td><td class=\"num now\">56.51</td><td class=\"num\">56.42</td><td class=\"num up\">＋0.09</td><td class=\"num up\">＋0.16%</td></tr><tr><td>6</td><td>XLU</td><td>Utilities</td><td class=\"num now\">43.61</td><td class=\"num\">43.55</td><td class=\"num up\">＋0.06</td><td class=\"num up\">＋0.14%</td></tr><tr><td>7</td><td>XLC</td><td>Communication Services</td><td class=\"num now\">105.38</td><td class=\"num\">105.58</td><td class=\"num down\">−0.20</td><td class=\"num down\">−0.19%</td></tr><tr><td>8</td><td>XLE</td><td>Energy</td><td class=\"num now\">60.90</td><td class=\"num\">61.29</td><td class=\"num down\">−0.39</td><td class=\"num down\">−0.64%</td></tr><tr><td>9</td><td>XLI</td><td>Industrials</td><td class=\"num now\">162.95</td><td class=\"num\">164.66</td><td class=\"num down\">−1.71</td><td class=\"num down\">−1.04%</td></tr><tr><td>10</td><td>XLY</td><td>Consumer Discretionary</td><td class=\"num now\">117.49</td><td class=\"num\">119.20</td><td class=\"num down\">−1.71</td><td class=\"num down\">−1.43%</td></tr><tr><td>11</td><td>XLK</td><td>Technology</td><td class=\"num now\">155.79</td><td class=\"num\">163.81</td><td class=\"num down\">−8.02</td><td class=\"num down\">−4.90%</td></tr>", "1M": "<tr><td>1</td><td>XLP</td><td>Consumer Staples</td><td class=\"num now\">92.30</td><td class=\"num\">88.26</td><td class=\"num up\">＋4.04</td><td class=\"num up\">＋4.58%</td></tr><tr><td>2</td><td>XLY</td><td>Consumer Discretionary</td><td class=\"num now\">117.49</td><td class=\"num\">113.10</td><td class=\"num up\">＋4.39</td><td class=\"num up\">＋3.88%</td></tr><tr><td>3</td><td>XLRE</td><td>Real Estate</td><td class=\"num now\">43.86</td><td class=\"num\">42.57</td><td class=\"num up\">＋1.29</td><td class=\"num up\">＋3.03%</td></tr><tr><td>4</td><td>XLU</td><td>Utilities</td><td class=\"num now\">43.61</td><td class=\"num\">42.56</td><td class=\"num up\">＋1.05</td><td class=\"num up\">＋2.47%</td></tr><tr><td>5</td><td>XLV</td><td>Health Care</td><td class=\"num now\">183.68</td><td class=\"num\">179.28</td><td class=\"num up\">＋4.40</td><td class=\"num up\">＋2.45%</td></tr><tr><td>6</td><td>XLF</td><td>Financials</td><td class=\"num now\">56.51</td><td class=\"num\">55.90</td><td class=\"num up\">＋0.61</td><td class=\"num up\">＋1.09%</td></tr><tr><td>7</td><td>XLC</td><td>Communication Services</td><td class=\"num now\">105.38</td><td class=\"num\">105.51</td><td class=\"num down\">−0.13</td><td class=\"num down\">−0.12%</td></tr><tr><td>8</td><td>XLB</td><td>Materials</td><td class=\"num now\">51.21</td><td class=\"num\">51.31</td><td class=\"num down\">−0.10</td><td class=\"num down\">−0.19%</td></tr><tr><td>9</td><td>XLI</td><td>Industrials</td><td class=\"num now\">162.95</td><td class=\"num\">164.62</td><td class=\"num down\">−1.67</td><td class=\"num down\">−1.01%</td></tr><tr><td>10</td><td>XLE</td><td>Energy</td><td class=\"num now\">60.90</td><td class=\"num\">69.33</td><td class=\"num down\">−8.43</td><td class=\"num down\">−12.16%</td></tr><tr><td>11</td><td>XLK</td><td>Technology</td><td class=\"num now\">155.79</td><td class=\"num\">183.23</td><td class=\"num down\">−27.44</td><td class=\"num down\">−14.98%</td></tr>", "3M": "<tr><td>1</td><td>XLP</td><td>Consumer Staples</td><td class=\"num now\">92.30</td><td class=\"num\">86.52</td><td class=\"num up\">＋5.78</td><td class=\"num up\">＋6.68%</td></tr><tr><td>2</td><td>XLV</td><td>Health Care</td><td class=\"num now\">183.68</td><td class=\"num\">175.29</td><td class=\"num up\">＋8.39</td><td class=\"num up\">＋4.79%</td></tr><tr><td>3</td><td>XLU</td><td>Utilities</td><td class=\"num now\">43.61</td><td class=\"num\">43.31</td><td class=\"num up\">＋0.30</td><td class=\"num up\">＋0.69%</td></tr><tr><td>4</td><td>XLY</td><td>Consumer Discretionary</td><td class=\"num now\">117.49</td><td class=\"num\">117.95</td><td class=\"num down\">−0.46</td><td class=\"num down\">−0.39%</td></tr><tr><td>5</td><td>XLE</td><td>Energy</td><td class=\"num now\">60.90</td><td class=\"num\">62.06</td><td class=\"num down\">−1.16</td><td class=\"num down\">−1.87%</td></tr><tr><td>6</td><td>XLF</td><td>Financials</td><td class=\"num now\">56.51</td><td class=\"num\">58.31</td><td class=\"num down\">−1.80</td><td class=\"num down\">−3.09%</td></tr><tr><td>7</td><td>XLRE</td><td>Real Estate</td><td class=\"num now\">43.86</td><td class=\"num\">45.36</td><td class=\"num down\">−1.50</td><td class=\"num down\">−3.31%</td></tr><tr><td>8</td><td>XLB</td><td>Materials</td><td class=\"num now\">51.21</td><td class=\"num\">53.58</td><td class=\"num down\">−2.37</td><td class=\"num down\">−4.42%</td></tr><tr><td>9</td><td>XLC</td><td>Communication Services</td><td class=\"num now\">105.38</td><td class=\"num\">113.18</td><td class=\"num down\">−7.80</td><td class=\"num down\">−6.89%</td></tr><tr><td>10</td><td>XLI</td><td>Industrials</td><td class=\"num now\">162.95</td><td class=\"num\">178.40</td><td class=\"num down\">−15.45</td><td class=\"num down\">−8.66%</td></tr><tr><td>11</td><td>XLK</td><td>Technology</td><td class=\"num now\">155.79</td><td class=\"num\">181.74</td><td class=\"num down\">−25.95</td><td class=\"num down\">−14.28%</td></tr>", "6M": "<tr><td>1</td><td>XLV</td><td>Health Care</td><td class=\"num now\">183.68</td><td class=\"num\">149.89</td><td class=\"num up\">＋33.79</td><td class=\"num up\">＋22.54%</td></tr><tr><td>2</td><td>XLP</td><td>Consumer Staples</td><td class=\"num now\">92.30</td><td class=\"num\">84.80</td><td class=\"num up\">＋7.50</td><td class=\"num up\">＋8.84%</td></tr><tr><td>3</td><td>XLF</td><td>Financials</td><td class=\"num now\">56.51</td><td class=\"num\">51.94</td><td class=\"num up\">＋4.57</td><td class=\"num up\">＋8.80%</td></tr><tr><td>4</td><td>XLE</td><td>Energy</td><td class=\"num now\">60.90</td><td class=\"num\">59.49</td><td class=\"num up\">＋1.41</td><td class=\"num up\">＋2.37%</td></tr><tr><td>5</td><td>XLB</td><td>Materials</td><td class=\"num now\">51.21</td><td class=\"num\">50.29</td><td class=\"num up\">＋0.92</td><td class=\"num up\">＋1.83%</td></tr><tr><td>6</td><td>XLY</td><td>Consumer Discretionary</td><td class=\"num now\">117.49</td><td class=\"num\">119.18</td><td class=\"num down\">−1.69</td><td class=\"num down\">−1.42%</td></tr><tr><td>7</td><td>XLRE</td><td>Real Estate</td><td class=\"num now\">43.86</td><td class=\"num\">44.56</td><td class=\"num down\">−0.70</td><td class=\"num down\">−1.57%</td></tr><tr><td>8</td><td>XLU</td><td>Utilities</td><td class=\"num now\">43.61</td><td class=\"num\">45.35</td><td class=\"num down\">−1.74</td><td class=\"num down\">−3.84%</td></tr><tr><td>9</td><td>XLI</td><td>Industrials</td><td class=\"num now\">162.95</td><td class=\"num\">171.77</td><td class=\"num down\">−8.82</td><td class=\"num down\">−5.13%</td></tr><tr><td>10</td><td>XLC</td><td>Communication Services</td><td class=\"num now\">105.38</td><td class=\"num\">115.46</td><td class=\"num down\">−10.08</td><td class=\"num down\">−8.73%</td></tr><tr><td>11</td><td>XLK</td><td>Technology</td><td class=\"num now\">155.79</td><td class=\"num\">180.39</td><td class=\"num down\">−24.60</td><td class=\"num down\">−13.64%</td></tr>", "YTD": "<tr><td>1</td><td>XLE</td><td>Energy</td><td class=\"num now\">60.90</td><td class=\"num\">44.71</td><td class=\"num up\">＋16.19</td><td class=\"num up\">＋36.21%</td></tr><tr><td>2</td><td>XLP</td><td>Consumer Staples</td><td class=\"num now\">92.30</td><td class=\"num\">77.68</td><td class=\"num up\">＋14.62</td><td class=\"num up\">＋18.82%</td></tr><tr><td>3</td><td>XLV</td><td>Health Care</td><td class=\"num now\">183.68</td><td class=\"num\">154.80</td><td class=\"num up\">＋28.88</td><td class=\"num up\">＋18.66%</td></tr><tr><td>4</td><td>XLB</td><td>Materials</td><td class=\"num now\">51.21</td><td class=\"num\">45.35</td><td class=\"num up\">＋5.86</td><td class=\"num up\">＋12.92%</td></tr><tr><td>5</td><td>XLRE</td><td>Real Estate</td><td class=\"num now\">43.86</td><td class=\"num\">40.35</td><td class=\"num up\">＋3.51</td><td class=\"num up\">＋8.70%</td></tr><tr><td>6</td><td>XLK</td><td>Technology</td><td class=\"num now\">155.79</td><td class=\"num\">143.97</td><td class=\"num up\">＋11.82</td><td class=\"num up\">＋8.21%</td></tr><tr><td>7</td><td>XLI</td><td>Industrials</td><td class=\"num now\">162.95</td><td class=\"num\">155.12</td><td class=\"num up\">＋7.83</td><td class=\"num up\">＋5.05%</td></tr><tr><td>8</td><td>XLF</td><td>Financials</td><td class=\"num now\">56.51</td><td class=\"num\">54.77</td><td class=\"num up\">＋1.74</td><td class=\"num up\">＋3.18%</td></tr><tr><td>9</td><td>XLU</td><td>Utilities</td><td class=\"num now\">43.61</td><td class=\"num\">42.69</td><td class=\"num up\">＋0.92</td><td class=\"num up\">＋2.16%</td></tr><tr><td>10</td><td>XLY</td><td>Consumer Discretionary</td><td class=\"num now\">117.49</td><td class=\"num\">119.41</td><td class=\"num down\">−1.92</td><td class=\"num down\">−1.61%</td></tr><tr><td>11</td><td>XLC</td><td>Communication Services</td><td class=\"num now\">105.38</td><td class=\"num\">117.72</td><td class=\"num down\">−12.34</td><td class=\"num down\">−10.48%</td></tr>", "1Y": "<tr><td>1</td><td>XLE</td><td>Energy</td><td class=\"num now\">60.90</td><td class=\"num\">44.31</td><td class=\"num up\">＋16.59</td><td class=\"num up\">＋37.44%</td></tr><tr><td>2</td><td>XLP</td><td>Consumer Staples</td><td class=\"num now\">92.30</td><td class=\"num\">78.06</td><td class=\"num up\">＋14.24</td><td class=\"num up\">＋18.24%</td></tr><tr><td>3</td><td>XLB</td><td>Materials</td><td class=\"num now\">51.21</td><td class=\"num\">43.90</td><td class=\"num up\">＋7.31</td><td class=\"num up\">＋16.65%</td></tr><tr><td>4</td><td>XLV</td><td>Health Care</td><td class=\"num now\">183.68</td><td class=\"num\">158.77</td><td class=\"num up\">＋24.91</td><td class=\"num up\">＋15.69%</td></tr><tr><td>5</td><td>XLK</td><td>Technology</td><td class=\"num now\">155.79</td><td class=\"num\">140.23</td><td class=\"num up\">＋15.56</td><td class=\"num up\">＋11.10%</td></tr><tr><td>6</td><td>XLF</td><td>Financials</td><td class=\"num now\">56.51</td><td class=\"num\">52.54</td><td class=\"num up\">＋3.97</td><td class=\"num up\">＋7.56%</td></tr><tr><td>7</td><td>XLI</td><td>Industrials</td><td class=\"num now\">162.95</td><td class=\"num\">151.92</td><td class=\"num up\">＋11.03</td><td class=\"num up\">＋7.26%</td></tr><tr><td>8</td><td>XLRE</td><td>Real Estate</td><td class=\"num now\">43.86</td><td class=\"num\">41.29</td><td class=\"num up\">＋2.57</td><td class=\"num up\">＋6.22%</td></tr><tr><td>9</td><td>XLY</td><td>Consumer Discretionary</td><td class=\"num now\">117.49</td><td class=\"num\">116.70</td><td class=\"num up\">＋0.79</td><td class=\"num up\">＋0.68%</td></tr><tr><td>10</td><td>XLU</td><td>Utilities</td><td class=\"num now\">43.61</td><td class=\"num\">44.40</td><td class=\"num down\">−0.79</td><td class=\"num down\">−1.78%</td></tr><tr><td>11</td><td>XLC</td><td>Communication Services</td><td class=\"num now\">105.38</td><td class=\"num\">114.30</td><td class=\"num down\">−8.92</td><td class=\"num down\">−7.80%</td></tr>", "5Y": "<tr><td>1</td><td>XLE</td><td>Energy</td><td class=\"num now\">60.90</td><td class=\"num\">28.95</td><td class=\"num up\">＋31.95</td><td class=\"num up\">＋110.36%</td></tr><tr><td>2</td><td>XLK</td><td>Technology</td><td class=\"num now\">155.79</td><td class=\"num\">85.12</td><td class=\"num up\">＋70.67</td><td class=\"num up\">＋83.02%</td></tr><tr><td>3</td><td>XLI</td><td>Industrials</td><td class=\"num now\">162.95</td><td class=\"num\">106.08</td><td class=\"num up\">＋56.87</td><td class=\"num up\">＋53.61%</td></tr><tr><td>4</td><td>XLF</td><td>Financials</td><td class=\"num now\">56.51</td><td class=\"num\">40.10</td><td class=\"num up\">＋16.41</td><td class=\"num up\">＋40.92%</td></tr><tr><td>5</td><td>XLV</td><td>Health Care</td><td class=\"num now\">183.68</td><td class=\"num\">132.46</td><td class=\"num up\">＋51.22</td><td class=\"num up\">＋38.67%</td></tr><tr><td>6</td><td>XLC</td><td>Communication Services</td><td class=\"num now\">105.38</td><td class=\"num\">78.62</td><td class=\"num up\">＋26.76</td><td class=\"num up\">＋34.04%</td></tr><tr><td>7</td><td>XLU</td><td>Utilities</td><td class=\"num now\">43.61</td><td class=\"num\">33.91</td><td class=\"num up\">＋9.70</td><td class=\"num up\">＋28.61%</td></tr><tr><td>8</td><td>XLP</td><td>Consumer Staples</td><td class=\"num now\">92.30</td><td class=\"num\">72.88</td><td class=\"num up\">＋19.42</td><td class=\"num up\">＋26.65%</td></tr><tr><td>9</td><td>XLB</td><td>Materials</td><td class=\"num now\">51.21</td><td class=\"num\">43.96</td><td class=\"num up\">＋7.25</td><td class=\"num up\">＋16.49%</td></tr><tr><td>10</td><td>XLY</td><td>Consumer Discretionary</td><td class=\"num now\">117.49</td><td class=\"num\">104.89</td><td class=\"num up\">＋12.60</td><td class=\"num up\">＋12.01%</td></tr><tr><td>11</td><td>XLRE</td><td>Real Estate</td><td class=\"num now\">43.86</td><td class=\"num\">49.13</td><td class=\"num down\">−5.27</td><td class=\"num down\">−10.73%</td></tr>"};
+  var PERIOD_CHIPS = {"1D": "Prior close → 11 December close", "5D": "From 19 November close → 27 November early close", "1M": "From 27 October close → 27 November early close", "3M": "From 27 August close → 27 November early close", "6M": "From 27 May close → 27 November early close", "YTD": "From the 31 December 2025 close → 27 November early close", "1Y": "From the 26 November 2025 close → 27 November 2026 early close (27 November 2025 was Thanksgiving, market closed)", "5Y": "From the 26 November 2021 close → 27 November 2026 early close"};
     function fillPeriod(group, pid) {
     var map = group === "idx-track" ? IDX_PERIODS : SEC_PERIODS;
     var bodyId = group === "idx-track" ? "idx-body" : "sec-body";
@@ -3238,15 +3239,15 @@ window.MARKET_REFRESH_PROXY = window.MARKET_REFRESH_PROXY || "";
   var CNBC_BASE = "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol";
 
   var TXT = LANG === "zh" ? {
-    idle: "數據：周四 12 月 10 日官方收市（16:00 ET；開啟時可更新）",
+    idle: "數據：周五 12 月 11 日官方收市（16:00 ET；開啟時可更新）",
     loading: "正在更新報價…",
-    fail: "未能更新即時報價，仍顯示上次官方收市（周四 12 月 10 日）",
+    fail: "未能更新即時報價，仍顯示上次官方收市（周五 12 月 11 日）",
     successPrefix: "即時／延遲報價，開啟時已更新：",
     successSuffix: " 香港時間",
     officialClose: "官方收市",
-    officialWed: "官方收市（周四 12 月 10 日）",
-    compiledCnh: "周四外匯時段收市（Yahoo 日線，非官方中間價）",
-    officialSettle: "周四官方結算",
+    officialWed: "官方收市（周五 12 月 11 日）",
+    compiledCnh: "周五外匯時段收市（Yahoo 日線，非官方中間價）",
+    officialSettle: "周五官方結算",
     vsOfficial: "對官方收市",
     vsSettle: "對官方結算",
     vsCompiled: "對編譯時盤中",
@@ -3255,19 +3256,19 @@ window.MARKET_REFRESH_PROXY = window.MARKET_REFRESH_PROXY || "";
     sameAsOfficial: "與官方收市相同",
     liveDelayed: "即時／延遲",
     mktYield: "市場收益率（US10Y，非財政部官方現金收益率）",
-    asof1d: "即時／延遲最後價，對官方周四 12 月 10 日收市",
+    asof1d: "即時／延遲最後價，對官方周五 12 月 11 日收市",
     sourceCnbc: "來源：CNBC delayed/live，非官方收市",
     nUpdated: "已更新"
   } : {
-    idle: "Data: official Thursday 10 December close, 16:00 ET (can update when opened)",
+    idle: "Data: official Friday 11 December close, 16:00 ET (can update when opened)",
     loading: "Refreshing quotes…",
-    fail: "Could not refresh live quotes; still showing the last official close (Thursday 10 December)",
+    fail: "Could not refresh live quotes; still showing the last official close (Friday 11 December)",
     successPrefix: "Live / delayed quotes, updated on open: ",
     successSuffix: " Hong Kong time",
     officialClose: "Official close",
-    officialWed: "Official close (Thursday 10 December)",
-    compiledCnh: "Thursday 10 December 16:00 ET FX session (Yahoo hourly, not an official fixing)",
-    officialSettle: "Thursday official settlement",
+    officialWed: "Official close (Friday 11 December)",
+    compiledCnh: "Friday FX-session close (Yahoo daily, not an official fixing)",
+    officialSettle: "Friday official settlement",
     vsOfficial: "vs official close",
     vsSettle: "vs official settlement",
     vsCompiled: "vs compiled print",
@@ -3276,38 +3277,38 @@ window.MARKET_REFRESH_PROXY = window.MARKET_REFRESH_PROXY || "";
     sameAsOfficial: "unchanged vs official close",
     liveDelayed: "Live / delayed",
     mktYield: "Market yield (US10Y, not the official Treasury cash yield)",
-    asof1d: "Live / delayed last vs official Thursday 10 December",
+    asof1d: "Live / delayed last vs official Friday 11 December",
     sourceCnbc: "Source: CNBC delayed/live, not an official close",
     nUpdated: "Updated"
   };
 
   var INST = {
-    spx:    { cnbc: ".SPX",   official: 7046.57,  dec: 2, ath: 7818.93,  kind: "equity" },
-    dji:    { cnbc: ".DJI",   official: 49148.59, dec: 2, ath: 54349.12, kind: "equity" },
-    ixic:   { cnbc: ".IXIC",  official: 23334.34, dec: 2, ath: 27599.79, kind: "equity" },
-    ndx:    { cnbc: ".NDX",   official: 25980.12, dec: 2, ath: 31224.47, kind: "equity" },
-    sox:    { cnbc: ".SOX",   official: 8794.95,  dec: 2, ath: 14634.72, kind: "equity" },
-    rut:    { cnbc: ".RUT",   official: 2653.03,  dec: 2, ath: 3068.42,  kind: "equity" },
-    vix:    { cnbc: ".VIX",   official: 26.23,    dec: 2,                kind: "vix" },
-    dxy:    { cnbc: ".DXY",   official: 105.67,   dec: 2,                kind: "fx" },
-    jpy:    { cnbc: "JPY=",   official: 161.094,  dec: 3,                kind: "fx" },
-    cnh:    { cnbc: "CNH=",   official: 6.6823,   dec: 4,                kind: "cnh" },
-    brent:  { cnbc: "@LCO.1", official: 90.18,    dec: 2,                kind: "fut" },
-    wti:    { cnbc: "@CL.1",  official: 81.91,    dec: 2,                kind: "fut" },
-    gold:   { cnbc: "@GC.1",  official: 3745.80,  dec: 2,                kind: "fut" },
-    silver: { cnbc: "@SI.1",  official: 44.323,   dec: 3,                kind: "fut" },
-    xlb:    { cnbc: "XLB",    official: 49.75,    dec: 2,                kind: "etf" },
-    xlre:   { cnbc: "XLRE",   official: 43.37,    dec: 2,                kind: "etf" },
-    xlc:    { cnbc: "XLC",    official: 109.53,   dec: 2,                kind: "etf" },
-    xli:    { cnbc: "XLI",    official: 162.46,   dec: 2,                kind: "etf" },
-    xle:    { cnbc: "XLE",    official: 61.79,    dec: 2,                kind: "etf" },
-    xlf:    { cnbc: "XLF",    official: 54.67,    dec: 2,                kind: "etf" },
-    xlu:    { cnbc: "XLU",    official: 42.88,    dec: 2,                kind: "etf" },
-    xlp:    { cnbc: "XLP",    official: 89.91,    dec: 2,                kind: "etf" },
-    xly:    { cnbc: "XLY",    official: 114.36,   dec: 2,                kind: "etf" },
-    xlv:    { cnbc: "XLV",    official: 179.64,   dec: 2,                kind: "etf" },
-    xlk:    { cnbc: "XLK",    official: 154.20,   dec: 2,                kind: "etf" },
-    spym:   { cnbc: "SPYM",   official: 82.46,    dec: 2,                kind: "etf" },
+    spx:    { cnbc: ".SPX",   official: 7066.17,  dec: 2, ath: 7818.93,  kind: "equity" },
+    dji:    { cnbc: ".DJI",   official: 48993.88, dec: 2, ath: 54349.12, kind: "equity" },
+    ixic:   { cnbc: ".IXIC",  official: 23587.96, dec: 2, ath: 27599.79, kind: "equity" },
+    ndx:    { cnbc: ".NDX",   official: 26312.85, dec: 2, ath: 31224.47, kind: "equity" },
+    sox:    { cnbc: ".SOX",   official: 9167.84,  dec: 2, ath: 14634.72, kind: "equity" },
+    rut:    { cnbc: ".RUT",   official: 2646.16,  dec: 2, ath: 3068.42,  kind: "equity" },
+    vix:    { cnbc: ".VIX",   official: 23.25,    dec: 2,                kind: "vix" },
+    dxy:    { cnbc: ".DXY",   official: 105.48,   dec: 2,                kind: "fx" },
+    jpy:    { cnbc: "JPY=",   official: 161.384,  dec: 3,                kind: "fx" },
+    cnh:    { cnbc: "CNH=",   official: 6.6841,   dec: 4,                kind: "cnh" },
+    brent:  { cnbc: "@LCO.1", official: 84.77,    dec: 2,                kind: "fut" },
+    wti:    { cnbc: "@CL.1",  official: 77.20,    dec: 2,                kind: "fut" },
+    gold:   { cnbc: "@GC.1",  official: 3743.70,  dec: 2,                kind: "fut" },
+    silver: { cnbc: "@SI.1",  official: 43.682,   dec: 3,                kind: "fut" },
+    xlb:    { cnbc: "XLB",    official: 49.86,    dec: 2,                kind: "etf" },
+    xlre:   { cnbc: "XLRE",   official: 43.57,    dec: 2,                kind: "etf" },
+    xlc:    { cnbc: "XLC",    official: 110.98,   dec: 2,                kind: "etf" },
+    xli:    { cnbc: "XLI",    official: 163.53,   dec: 2,                kind: "etf" },
+    xle:    { cnbc: "XLE",    official: 58.82,    dec: 2,                kind: "etf" },
+    xlf:    { cnbc: "XLF",    official: 54.31,    dec: 2,                kind: "etf" },
+    xlu:    { cnbc: "XLU",    official: 41.81,    dec: 2,                kind: "etf" },
+    xlp:    { cnbc: "XLP",    official: 89.28,    dec: 2,                kind: "etf" },
+    xly:    { cnbc: "XLY",    official: 115.27,   dec: 2,                kind: "etf" },
+    xlv:    { cnbc: "XLV",    official: 179.46,   dec: 2,                kind: "etf" },
+    xlk:    { cnbc: "XLK",    official: 156.07,   dec: 2,                kind: "etf" },
+    spym:   { cnbc: "SPYM",   official: 82.69,    dec: 2,                kind: "etf" },
     us10y:  { cnbc: "US10Y",  official: 4.94,     dec: 3,                kind: "yield" }
   };
 
