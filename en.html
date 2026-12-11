@@ -1541,10 +1541,10 @@ p.i-label {
         <button type="button" class="btn-refresh" id="quote-refresh-btn">Refresh quotes</button>
       </div>
     </div>
-    <div class="quote-status-row"><span id="quote-status" class="quote-status" data-snapshot-date="2026-12-10" data-snapshot-close="16:00" data-snapshot-job="post-close">Data: official Thursday 10 December close, 16:00 ET (can update when opened)</span></div>
+    <div class="quote-status-row"><span id="quote-status" class="quote-status" data-snapshot-date="2026-12-10" data-snapshot-close="16:00" data-snapshot-job="morning">Data: official Thursday 10 December close, 16:00 ET (can update when opened)</span></div>
       <div class="asof-row" aria-label="As of">
       <span class="asof"><b>Equities / VIX / breadth</b>　official Thursday 10 December close, 16:00 ET</span>
-      <span class="asof"><b>Cross-asset</b>　Official settlement / FX-session close, same timestamp</span>
+      <span class="asof"><b>Cross-asset</b>　08:00 ET intraday, not an equity official close and not treated as an official settle unless labeled</span>
       <span class="asof"><b>HY OAS</b>　2026-11-26 (latest official 377 bps, same as the 25th; the 27 Nov official print is still unpublished)</span>
       <span class="asof"><b>10-year</b>　2026-11-27 official Treasury (4.94%, 9 bp above the 25th)</span>
       <span class="asof"><b>CPI／PPI／NFP</b>　CPI is official BLS November 2026 (released 10 Dec); NFP is official BLS November 2026 (released 4 Dec); PPI remains official October (as of 11 Dec, Hong Kong)</span>
@@ -1566,7 +1566,7 @@ p.i-label {
 
 <main>
 <p class="i-label">Auto-updated snapshot<button type="button" class="i-btn" aria-expanded="false" aria-controls="auto-snapshot-note" aria-label="Details"><span class="i-mark" aria-hidden="true">(i)</span></button></p>
-<p class="note i-pop" id="auto-snapshot-note" role="note" hidden>Auto-updated snapshot: official closes for equities, VIX, the 11 sector SPDRs, and SPY / QQQ / RSP / QQEW / SPYM are the official Thursday 10 December close, 16:00 ET. Factual status lines (correction zone, VIX band, stored 5 Nov 2026 anchors, stored streaks, and the sector leader/laggard) follow those closes. The 08:00 ET run refreshes cross-assets only and does not rewrite equity or VIX status from overnight prints. The bottom call, probabilities, commentary, GDP, PCE, CPI, PPI, NFP, official HY OAS, ChartRow breadth, SSGA holding weights, and official Treasury cash yields stay on the last human edition.</p>
+<p class="note i-pop" id="auto-snapshot-note" role="note" hidden>Auto-updated snapshot: official closes for equities, VIX, the 11 sector SPDRs, and SPY / QQQ / RSP / QQEW / SPYM are the official Thursday 10 December close, 16:00 ET. Factual status lines (correction zone, VIX band, stored 5 Nov 2026 anchors, stored streaks, and the sector leader/laggard) follow those closes. The 08:00 ET run refreshes cross-assets only and does not rewrite equity or VIX status from overnight prints. The bottom call, probabilities, commentary, GDP, PCE, CPI, PPI, NFP, official HY OAS, ChartRow breadth, SSGA holding weights, and official Treasury cash yields stay on the last human edition. A cross-asset tile marked intraday is not an official settlement.</p>
 
 <!-- ===================== Overview ===================== -->
 <section class="block" id="overview">
@@ -1605,9 +1605,9 @@ p.i-label {
       <div class="tile-top"><span class="ico cyan" aria-hidden="true"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v14M8.5 7.2c1.2-1 3.8-1 5 0s1.2 2.6 0 3.6c-1.2 1-3.8 1-5 0M8.5 10.8c1.2-1 3.8-1 5 0s1.2 2.6 0 3.6c-1.2 1-3.8 1-5 0"/></svg></span>
         <div class="k">DXY</div>
       </div>
-      <div class="v">105.67</div>
-      <span class="chg up">▲ ＋0.97%</span>
-      <div class="s">10 December FX-session close; CNBC 105.67; Yahoo 105.67</div>
+      <div class="v">105.22</div>
+      <span class="chg up">▲ ＋0.54%</span>
+      <div class="s">Intraday 105.22; CNBC 105.223; Yahoo 105.16. Last official figure remains 105.67</div>
     </div>
     <div class="tile hero warn-card">
       <div class="tile-top"><span class="ico amber" aria-hidden="true"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="13" width="3.2" height="5" rx=".6" fill="currentColor" stroke="none"/><rect x="8.4" y="9" width="3.2" height="9" rx=".6" fill="currentColor" stroke="none"/><rect x="13.8" y="5" width="3.2" height="13" rx=".6" fill="currentColor" stroke="none"/></svg></span>
@@ -2119,7 +2119,7 @@ p.i-label {
       <div class="v">4.94%</div>
       <div class="d">Official 27 November</div>
       <div class="s">Official Treasury cash yield ｜ 9 bp above 4.85% on the 25th<br/>2-year 4.69% (8 bp above 4.61% on the 25th)</div>
-    <div class="quote-official">Market yield US10Y 4.929% (16:00 ET, not the official Treasury cash yield)</div></div>
+    <div class="quote-official">Market yield US10Y 4.903% (08:17 ET, not the official Treasury cash yield)</div></div>
     <div class="tile">
       <div class="k">Unemployment rate U-3</div>
       <div class="v">4.0%</div>
@@ -2240,9 +2240,9 @@ p.i-label {
 <div class="grid g4">
     <div class="tile" data-live="brent">
       <div class="k">Brent January</div>
-      <div class="v">90.18</div>
-      <div class="d">Official settle −2.97%</div>
-      <div class="s">CNBC settle 90.18 (10 December); Yahoo 90.18</div>
+      <div class="v">85.81</div>
+      <div class="d">08:00 ET intraday −7.67%, not an official settle</div>
+      <div class="s">Intraday 85.81; CNBC 85.81; Yahoo 90.18. Last official figure remains 90.18</div>
       <div class="range-wrap">
         <div class="range-bar"><div class="range-dot" style="left:76%;" title="95.44 vs 2026 high 126.10"></div></div>
         <div class="range-labels"><span>Thursday 96.57</span><span>2026 high 126.10</span></div>
@@ -2250,9 +2250,9 @@ p.i-label {
     </div>
     <div class="tile" data-live="wti">
       <div class="k">WTI January</div>
-      <div class="v">81.91</div>
-      <div class="d">Official settle −0.12%</div>
-      <div class="s">CNBC settle 81.91 (10 December); Yahoo 81.91</div>
+      <div class="v">78.24</div>
+      <div class="d">08:00 ET intraday −4.60%, not an official settle</div>
+      <div class="s">Intraday 78.24; CNBC 78.24; Yahoo 81.91. Last official figure remains 81.91</div>
       <div class="range-wrap">
         <div class="range-bar"><div class="range-dot" style="left:70%;" title="83.08 vs 2026 high 119.48"></div></div>
         <div class="range-labels"><span>Wednesday 83.68</span><span>2026 high 119.48</span></div>
@@ -2260,9 +2260,9 @@ p.i-label {
     </div>
     <div class="tile" data-live="gold">
       <div class="k">Gold COMEX</div>
-      <div class="v">3,745.80</div>
-      <div class="d">Official settle −1.47%</div>
-      <div class="s">CNBC settle 3745.80 (10 December); Yahoo 3745.80</div>
+      <div class="v">3,739.80</div>
+      <div class="d">08:00 ET intraday −1.63%, not an official settle</div>
+      <div class="s">Intraday 3,739.80; CNBC 3739.80; Yahoo 3745.80. Last official figure remains 3,745.80</div>
       <div class="range-wrap">
         <div class="range-bar"><div class="range-dot" style="left:65%;" title="3,639.60 vs January high 5,586.2"></div></div>
         <div class="range-labels"><span>Wednesday 3,535.80</span><span>January high 5,586.2</span></div>
@@ -2270,9 +2270,9 @@ p.i-label {
     </div>
     <div class="tile" data-live="silver">
       <div class="k">Silver COMEX</div>
-      <div class="v">44.323</div>
-      <div class="d">Official settle −2.52%</div>
-      <div class="s">CNBC settle 44.323 (10 December); Yahoo 43.903</div>
+      <div class="v">44.005</div>
+      <div class="d">08:00 ET intraday −3.22%, not an official settle</div>
+      <div class="s">Intraday 44.005; CNBC 44.005; Yahoo 43.903. Last official figure remains 44.323</div>
       <div class="range-wrap">
         <div class="range-bar"><div class="range-dot" style="left:36%;" title="43.167 vs January high 121.30"></div></div>
         <div class="range-labels"><span>Wednesday 40.058</span><span>January high 121.30</span></div>
@@ -2283,9 +2283,9 @@ p.i-label {
   <div class="grid g3" style="margin-top:12px;">
     <div class="tile" data-live="dxy">
       <div class="k">US Dollar Index DXY</div>
-      <div class="v">105.67</div>
-      <div class="d">FX-session close ＋0.97%</div>
-      <div class="s">10 December FX-session close; CNBC 105.67; Yahoo 105.67</div>
+      <div class="v">105.22</div>
+      <div class="d">08:00 ET intraday ＋0.54%, not an official settle</div>
+      <div class="s">Intraday 105.22; CNBC 105.223; Yahoo 105.16. Last official figure remains 105.67</div>
       <div class="range-wrap">
         <div class="range-bar"><div class="range-dot" style="left:55%;" title="104.04"></div></div>
         <div class="range-labels"><span>Friday 104.04</span><span>Wednesday 103.67</span></div>
@@ -2293,9 +2293,9 @@ p.i-label {
     </div>
     <div class="tile" data-live="jpy">
       <div class="k">USD/JPY</div>
-      <div class="v">161.094</div>
-      <div class="d">FX-session close ＋0.22%</div>
-      <div class="s">Yahoo daily 161.094 (10 December); CNBC previous close 161.61</div>
+      <div class="v">161.208</div>
+      <div class="d">08:00 ET intraday ＋0.29%, not an official settle</div>
+      <div class="s">Intraday 161.208; CNBC 161.200; Yahoo 161.208. Last official figure remains 161.094</div>
       <div class="range-wrap">
         <div class="range-bar"><div class="range-dot" style="left:97%;" title="159.281 vs 2026 high 163.98"></div></div>
         <div class="range-labels"><span>Yahoo Friday 159.281</span><span>2026 high 163.98</span></div>
@@ -2303,9 +2303,9 @@ p.i-label {
     </div>
     <div class="tile" data-live="cnh">
       <div class="k">Offshore renminbi (USD/CNH)</div>
-      <div class="v">6.6823</div>
-      <div class="d">FX-session close ＋0.14%</div>
-      <div class="s">10 December 16:00 ET: Yahoo hourly 6.6823; CNBC previous close 6.6824</div>
+      <div class="v">6.6836</div>
+      <div class="d">08:00 ET intraday ＋0.16%, not an official settle</div>
+      <div class="s">Intraday 6.6836; CNBC 6.6828; Yahoo 6.6836. Last official figure remains 6.6823</div>
       <div class="range-wrap">
         <div class="range-bar"><div class="range-dot" style="left:6%;" title="6.6542 vs 2026 high 7.00"></div></div>
         <div class="range-labels"><span>Yahoo previous 6.6587</span><span>2026 high 7.00 (CNBC 1/8)</span></div>
