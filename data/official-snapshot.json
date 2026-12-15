@@ -1,12 +1,12 @@
 {
   "version": 1,
   "equitySession": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "closeEt": "16:00",
     "earlyClose": false
   },
   "previousEquitySession": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "closeEt": "16:00",
     "earlyClose": false
   },
@@ -15,8 +15,8 @@
       "cnbc": ".SPX",
       "yahoo": "^GSPC",
       "dec": 2,
-      "close": "6984.58",
-      "prevClose": "7066.17",
+      "close": "6893.46",
+      "prevClose": "6984.58",
       "kind": "equity",
       "ath": "7818.93",
       "athDate": "2026-10-06"
@@ -25,8 +25,8 @@
       "cnbc": ".DJI",
       "yahoo": "^DJI",
       "dec": 2,
-      "close": "48499.55",
-      "prevClose": "48993.88",
+      "close": "47713.51",
+      "prevClose": "48499.55",
       "kind": "equity",
       "ath": "54349.12",
       "athDate": "2026-08-05"
@@ -35,8 +35,8 @@
       "cnbc": ".IXIC",
       "yahoo": "^IXIC",
       "dec": 2,
-      "close": "23308.75",
-      "prevClose": "23587.96",
+      "close": "23106.43",
+      "prevClose": "23308.75",
       "kind": "equity",
       "ath": "27599.79",
       "athDate": "2026-10-06"
@@ -45,8 +45,8 @@
       "cnbc": ".NDX",
       "yahoo": "^NDX",
       "dec": 2,
-      "close": "25951.63",
-      "prevClose": "26312.85",
+      "close": "25728.48",
+      "prevClose": "25951.63",
       "kind": "equity",
       "ath": "31224.47",
       "athDate": "2026-10-06"
@@ -55,8 +55,8 @@
       "cnbc": ".SOX",
       "yahoo": "^SOX",
       "dec": 2,
-      "close": "8886.08",
-      "prevClose": "9167.84",
+      "close": "8840.19",
+      "prevClose": "8886.08",
       "kind": "equity",
       "ath": "14634.72",
       "athDate": "2026-06-22"
@@ -65,8 +65,8 @@
       "cnbc": ".RUT",
       "yahoo": "^RUT",
       "dec": 2,
-      "close": "2620.58",
-      "prevClose": "2646.16",
+      "close": "2585.55",
+      "prevClose": "2620.58",
       "kind": "equity",
       "ath": "3068.42",
       "athDate": "2026-08-14"
@@ -75,16 +75,16 @@
       "cnbc": ".VIX",
       "yahoo": "^VIX",
       "dec": 2,
-      "close": "24.61",
-      "prevClose": "23.25",
+      "close": "25.40",
+      "prevClose": "24.61",
       "kind": "vix"
     },
     "spy": {
       "cnbc": "SPY",
       "yahoo": "SPY",
       "dec": 2,
-      "close": "697.43",
-      "prevClose": "705.29",
+      "close": "688.57",
+      "prevClose": "697.43",
       "kind": "etf",
       "ath": "779.118528",
       "athDate": "2026-10-06"
@@ -93,8 +93,8 @@
       "cnbc": "QQQ",
       "yahoo": "QQQ",
       "dec": 2,
-      "close": "631.80",
-      "prevClose": "640.57",
+      "close": "626.53",
+      "prevClose": "631.80",
       "kind": "etf",
       "ath": "759.703583",
       "athDate": "2026-10-06"
@@ -103,8 +103,8 @@
       "cnbc": "RSP",
       "yahoo": "RSP",
       "dec": 2,
-      "close": "210.23",
-      "prevClose": "211.91",
+      "close": "207.44",
+      "prevClose": "210.23",
       "kind": "etf",
       "ath": "223.338106",
       "athDate": "2026-10-06"
@@ -113,8 +113,8 @@
       "cnbc": "QQEW",
       "yahoo": "QQEW",
       "dec": 2,
-      "close": "141.24",
-      "prevClose": "143.26",
+      "close": "140.08",
+      "prevClose": "141.24",
       "kind": "etf",
       "ath": "167.037992",
       "athDate": "2026-10-06"
@@ -123,8 +123,8 @@
       "cnbc": "SPYM",
       "yahoo": "SPYM",
       "dec": 2,
-      "close": "81.77",
-      "prevClose": "82.69",
+      "close": "80.75",
+      "prevClose": "81.77",
       "kind": "etf",
       "ath": "91.721040",
       "athDate": "2026-10-06"
@@ -133,8 +133,8 @@
       "cnbc": "XLB",
       "yahoo": "XLB",
       "dec": 2,
-      "close": "49.10",
-      "prevClose": "49.86",
+      "close": "48.00",
+      "prevClose": "49.10",
       "kind": "sector",
       "ath": "53.901809",
       "athDate": "2026-10-06"
@@ -143,8 +143,8 @@
       "cnbc": "XLRE",
       "yahoo": "XLRE",
       "dec": 2,
-      "close": "43.54",
-      "prevClose": "43.57",
+      "close": "43.51",
+      "prevClose": "43.54",
       "kind": "sector",
       "ath": "51.81",
       "athDate": "2021-12-31"
@@ -153,8 +153,8 @@
       "cnbc": "XLC",
       "yahoo": "XLC",
       "dec": 2,
-      "close": "108.85",
-      "prevClose": "110.98",
+      "close": "108.01",
+      "prevClose": "108.85",
       "kind": "sector",
       "ath": "120.075969",
       "athDate": "2026-10-06"
@@ -163,8 +163,8 @@
       "cnbc": "XLI",
       "yahoo": "XLI",
       "dec": 2,
-      "close": "162.15",
-      "prevClose": "163.53",
+      "close": "159.19",
+      "prevClose": "162.15",
       "kind": "sector",
       "ath": "186.504450",
       "athDate": "2026-10-06"
@@ -173,8 +173,8 @@
       "cnbc": "XLE",
       "yahoo": "XLE",
       "dec": 2,
-      "close": "58.28",
-      "prevClose": "58.82",
+      "close": "56.96",
+      "prevClose": "58.28",
       "kind": "sector",
       "ath": "70.023845",
       "athDate": "2026-10-06"
@@ -183,8 +183,8 @@
       "cnbc": "XLF",
       "yahoo": "XLF",
       "dec": 2,
-      "close": "53.66",
-      "prevClose": "54.31",
+      "close": "52.81",
+      "prevClose": "53.66",
       "kind": "sector",
       "ath": "59.202486",
       "athDate": "2026-10-06"
@@ -193,8 +193,8 @@
       "cnbc": "XLU",
       "yahoo": "XLU",
       "dec": 2,
-      "close": "42.15",
-      "prevClose": "41.81",
+      "close": "41.89",
+      "prevClose": "42.15",
       "kind": "sector",
       "ath": "47.729753",
       "athDate": "2026-10-06"
@@ -203,8 +203,8 @@
       "cnbc": "XLP",
       "yahoo": "XLP",
       "dec": 2,
-      "close": "89.05",
-      "prevClose": "89.28",
+      "close": "87.90",
+      "prevClose": "89.05",
       "kind": "sector",
       "ath": "92.68",
       "athDate": "2026-11-27"
@@ -213,8 +213,8 @@
       "cnbc": "XLY",
       "yahoo": "XLY",
       "dec": 2,
-      "close": "115.43",
-      "prevClose": "115.27",
+      "close": "113.66",
+      "prevClose": "115.43",
       "kind": "sector",
       "ath": "124.514790",
       "athDate": "2026-10-06"
@@ -223,8 +223,8 @@
       "cnbc": "XLV",
       "yahoo": "XLV",
       "dec": 2,
-      "close": "178.40",
-      "prevClose": "179.46",
+      "close": "175.89",
+      "prevClose": "178.40",
       "kind": "sector",
       "ath": "189.662273",
       "athDate": "2026-10-06"
@@ -233,8 +233,8 @@
       "cnbc": "XLK",
       "yahoo": "XLK",
       "dec": 2,
-      "close": "153.19",
-      "prevClose": "156.07",
+      "close": "152.00",
+      "prevClose": "153.19",
       "kind": "sector",
       "ath": "202.00",
       "athDate": "2026-10-06"
@@ -245,112 +245,103 @@
       "cnbc": "@LCO.1",
       "yahoo": "BZ=F",
       "dec": 2,
-      "value": "84.78",
-      "display": "84.14",
-      "prev": "84.77",
-      "displayKind": "intraday",
-      "officialSettle": "84.78",
-      "settleDate": "2026-12-14",
+      "value": "83.17",
+      "display": "83.17",
+      "prev": "84.78",
+      "displayKind": "settle",
+      "officialSettle": "83.17",
+      "settleDate": "2026-12-15",
       "source": "cnbc-settle",
-      "cnbcLast": "84.14",
-      "asOf": "2026-12-15T08:22",
-      "yahooLast": "84.83"
+      "cnbcLast": "83.13",
+      "asOf": "2026-12-15",
+      "yahooLast": "81.71"
     },
     "wti": {
       "cnbc": "@CL.1",
       "yahoo": "CL=F",
       "dec": 2,
-      "value": "77.52",
-      "display": "77.22",
-      "prev": "77.20",
-      "displayKind": "intraday",
-      "officialSettle": "77.52",
-      "settleDate": "2026-12-14",
+      "value": "76.08",
+      "display": "76.08",
+      "prev": "77.52",
+      "displayKind": "settle",
+      "officialSettle": "76.08",
+      "settleDate": "2026-12-15",
       "source": "cnbc-settle",
-      "cnbcLast": "77.22",
-      "yahooLast": "77.62",
-      "asOf": "2026-12-15T08:22"
+      "cnbcLast": "75.93",
+      "yahooLast": "75.92",
+      "asOf": "2026-12-15"
     },
     "gold": {
       "cnbc": "@GC.1",
       "yahoo": "GC=F",
       "dec": 2,
-      "value": "3689.60",
-      "display": "3730.20",
-      "prev": "3743.70",
-      "displayKind": "intraday",
-      "officialSettle": "3689.60",
-      "settleDate": "2026-12-14",
+      "value": "3738.10",
+      "display": "3738.10",
+      "prev": "3689.60",
+      "displayKind": "settle",
+      "officialSettle": "3738.10",
+      "settleDate": "2026-12-15",
       "source": "cnbc-settle",
-      "cnbcLast": "3730.20",
-      "yahooLast": "3686.30",
-      "asOf": "2026-12-15T08:22"
+      "cnbcLast": "3728.00",
+      "yahooLast": "3728.20",
+      "asOf": "2026-12-15"
     },
     "silver": {
       "cnbc": "@SI.1",
       "yahoo": "SI=F",
       "dec": 3,
-      "value": "42.119",
-      "display": "43.160",
-      "prev": "43.682",
-      "displayKind": "intraday",
-      "officialSettle": "42.119",
-      "settleDate": "2026-12-14",
+      "value": "43.334",
+      "display": "43.334",
+      "prev": "42.119",
+      "displayKind": "settle",
+      "officialSettle": "43.334",
+      "settleDate": "2026-12-15",
       "source": "cnbc-settle",
-      "cnbcLast": "43.160",
-      "yahooLast": "42.035",
-      "asOf": "2026-12-15T08:22"
+      "cnbcLast": "43.010",
+      "yahooLast": "43.010",
+      "asOf": "2026-12-15"
     },
     "dxy": {
       "cnbc": ".DXY",
       "yahoo": "DX-Y.NYB",
       "dec": 2,
-      "value": "105.92",
-      "display": "106.04",
-      "prev": "105.48",
-      "displayKind": "intraday",
+      "value": "105.74",
+      "display": "105.74",
+      "prev": "105.92",
+      "displayKind": "fx-close",
       "source": "cnbc",
-      "cnbcLast": "106.042",
-      "yahooLast": "106.04",
-      "asOf": "2026-12-15T08:22"
+      "cnbcLast": "105.739",
+      "yahooLast": "105.75",
+      "asOf": "2026-12-15"
     },
     "jpy": {
       "cnbc": "JPY=",
       "yahoo": "JPY=X",
       "dec": 3,
-      "value": "161.779",
-      "display": "162.024",
-      "prev": "161.384",
-      "displayKind": "intraday",
+      "value": "161.765",
+      "display": "161.765",
+      "prev": "161.779",
+      "displayKind": "fx-close",
       "source": "yahoo",
-      "cnbcLast": "162.020",
-      "yahooLast": "162.024",
-      "asOf": "2026-12-15T08:22"
+      "cnbcLast": "161.760",
+      "yahooLast": "161.765",
+      "asOf": "2026-12-15"
     },
     "cnh": {
       "cnbc": "CNH=",
       "yahoo": "CNH=X",
       "dec": 4,
-      "value": "6.6985",
-      "display": "6.7038",
-      "prev": "6.6841",
-      "displayKind": "intraday",
+      "value": "6.7067",
+      "display": "6.7067",
+      "prev": "6.6985",
+      "displayKind": "fx-close",
       "source": "yahoo",
-      "cnbcLast": "6.7036",
-      "yahooLast": "6.7038",
-      "asOf": "2026-12-15T08:22"
+      "cnbcLast": "6.7064",
+      "yahooLast": "6.7067",
+      "asOf": "2026-12-15"
     }
   },
   "vixPath": [
-    {
-      "date": "2026-11-19",
-      "close": "28.44",
-      "marker": null,
-      "note": {
-        "zh": "周四",
-        "en": "Thursday"
-      }
-    },
     {
       "date": "2026-11-20",
       "close": "35.89",
@@ -467,6 +458,15 @@
         "zh": "周一",
         "en": "Monday"
       }
+    },
+    {
+      "date": "2026-12-15",
+      "close": "25.40",
+      "marker": null,
+      "note": {
+        "zh": "周二",
+        "en": "Tuesday"
+      }
     }
   ],
   "anchors": {
@@ -476,12 +476,12 @@
     }
   },
   "streaks": {
-    "dji": -4,
-    "rut": -3
+    "dji": -5,
+    "rut": -4
   },
   "us10yMarket": {
-    "value": "4.867",
-    "asOf": "2026-12-15T08:22"
+    "value": "4.835",
+    "asOf": "2026-12-15T16:24"
   },
   "notes": [
     "Seeded from the Friday 27 November 2026 early close already published in zh.html, en.html, and the CNBC quote script.",
