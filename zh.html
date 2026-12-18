@@ -3425,7 +3425,7 @@ window.MARKET_REFRESH_PROXY = window.MARKET_REFRESH_PROXY || "";
   function almostEqual(a, b, dec) {
     if (a == null || b == null) return false;
     var eps = Math.pow(10, -(dec == null ? 4 : dec)) / 2;
-    return Math.abs(a - b) < Math.max(eps, 0.0000001);
+    return Math.abs(a - b) <= Math.max(eps, 0.0000001) + 1e-8;
   }
 
   function ensureOfficialLine(root, text) {
